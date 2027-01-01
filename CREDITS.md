@@ -397,6 +397,14 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: William Warby
   - Source: https://commons.wikimedia.org/wiki/File:Cheetah_portrait_Whipsnade_Zoo.jpg
   - Licence: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+- **images/photos/clownfish-9.webp** — File:Ocellaris clownfish (Amphiprion ocellaris) (35272133494).jpg
+  - Author: Rickard Zerpe
+  - Source: https://commons.wikimedia.org/wiki/File:Ocellaris_clownfish_(Amphiprion_ocellaris)_(35272133494).jpg
+  - Licence: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+- **images/photos/cricket-6.webp** — File:Field Cricket. Gryllus campestris, female (45338248741).jpg
+  - Author: gailhampshire from Cradley, Malvern, U.K
+  - Source: https://commons.wikimedia.org/wiki/File:Field_Cricket._Gryllus_campestris,_female_(45338248741).jpg
+  - Licence: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
 - **images/photos/crocodile-2.webp** — File:Nile crocodile head.jpg
   - Author: Leigh Bedford
   - Source: https://commons.wikimedia.org/wiki/File:Nile_crocodile_head.jpg
@@ -481,9 +489,17 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Alexis Lours
   - Source: https://commons.wikimedia.org/wiki/File:European_rabbit_(Oryctolagus_cuniculus)_kitten.jpg
   - Licence: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+- **images/photos/seagull-5.webp** — File:Larus portrait.jpg
+  - Author: Stefano Corso
+  - Source: https://commons.wikimedia.org/wiki/File:Larus_portrait.jpg
+  - Licence: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
 - **images/photos/seahorse-3.webp** — File:Hippocampus guttulatus 1.jpg
   - Author: prilfish
   - Source: https://commons.wikimedia.org/wiki/File:Hippocampus_guttulatus_1.jpg
+  - Licence: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+- **images/photos/seahorse-4.webp** — File:Hippocampus guttulatus - 9570910445.jpg
+  - Author: Carlos Fernandez-Cid, carloscies
+  - Source: https://commons.wikimedia.org/wiki/File:Hippocampus_guttulatus_-_9570910445.jpg
   - Licence: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
 - **images/photos/seal-8.webp** — File:Harbor Seal, Phoca vitulina - Flickr - GregTheBusker.jpg
   - Author: Greg Schechter from San Francisco, USA
@@ -509,6 +525,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: lwolfartist
   - Source: https://commons.wikimedia.org/wiki/File:Ovis_aries_DSC02266.jpg
   - Licence: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+- **images/photos/shrimp-5.webp** — File:Palaemon elegans1.jpg
+  - Author: Enrique Dans (edans) from Madrid, Spain
+  - Source: https://commons.wikimedia.org/wiki/File:Palaemon_elegans1.jpg
+  - Licence: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
 - **images/photos/skunk-2.webp** — File:Striped Skunk (Mephitis mephitis) DSC 0030.jpg
   - Author: Dan &amp; Lin Dzurisin
   - Source: https://commons.wikimedia.org/wiki/File:Striped_Skunk_(Mephitis_mephitis)_DSC_0030.jpg
@@ -532,6 +552,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/sloth-9.webp** — File:Choloepus hoffmanni.jpg
   - Author: Woodsm
   - Source: https://commons.wikimedia.org/wiki/File:Choloepus_hoffmanni.jpg
+  - Licence: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+- **images/photos/spider-6.webp** — File:Thomas Bresson - Araneus diadematus (by).jpg
+  - Author: Thomas Bresson
+  - Source: https://commons.wikimedia.org/wiki/File:Thomas_Bresson_-_Araneus_diadematus_(by).jpg
   - Licence: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
 - **images/photos/squid-3.webp** — File:Doryteuthis pealeii (I1398) 0945 (30380298154).jpg
   - Author: Smithsonian Environmental Research Center
@@ -595,6 +619,14 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Michael Gäbler
   - Source: https://commons.wikimedia.org/wiki/File:Bison_bonasus_(Linnaeus_1758).jpg
   - Licence: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)
+- **images/photos/boar-7.webp** — File:Wildschwein Sus scrofa 2.jpg
+  - Author: Holger Krisp
+  - Source: https://commons.wikimedia.org/wiki/File:Wildschwein_Sus_scrofa_2.jpg
+  - Licence: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)
+- **images/photos/butterfly-8.webp** — File:Papilio Machaon JPG1a.jpg
+  - Author: Jean-Pol GRANDMONT
+  - Source: https://commons.wikimedia.org/wiki/File:Papilio_Machaon_JPG1a.jpg
+  - Licence: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)
 - **images/photos/cat-10.webp** — File:Felis catus 02.jpg
   - Author: Crusier
   - Source: https://commons.wikimedia.org/wiki/File:Felis_catus_02.jpg
@@ -606,6 +638,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/cricket-3.webp** — File:Feldgrille Gryllus campestris.jpg
   - Author: Holger Krisp
   - Source: https://commons.wikimedia.org/wiki/File:Feldgrille_Gryllus_campestris.jpg
+  - Licence: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)
+- **images/photos/cricket-5.webp** — File:Gryllus campestris (Gryllidae) - (nymph), Clécy, France.jpg
+  - Author: This image is created by user B. Schoenmakers at Observation.org , a global biodiversity recording project.
+  - Source: https://commons.wikimedia.org/wiki/File:Gryllus_campestris_(Gryllidae)_-_(nymph),_Cl%C3%A9cy,_France.jpg
   - Licence: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)
 - **images/photos/deer-5.webp** — File:Cervus elaphus (female).jpg
   - Author: Michael Gäbler
@@ -647,6 +683,14 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Christoph Caina
   - Source: https://commons.wikimedia.org/wiki/File:Lacerta_agilis_male_portrait.JPG
   - Licence: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)
+- **images/photos/lobster-6.webp** — File:Homarus gammarus – Carantec.jpg
+  - Author: This photo has been taken by Matthieu Sontag (User:Mirgolth) and released under the licenses stated below. You are free to use it for any purpose as long as you credit me as author, Wikimedia Commons as site and follow the terms of the licenses. Could you be kind enough to leave me a message on this page to inform me about your use of this picture.
+  - Source: https://commons.wikimedia.org/wiki/File:Homarus_gammarus_%E2%80%93_Carantec.jpg
+  - Licence: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)
+- **images/photos/mosquito-7.webp** — File:Culex pipiens - torrentium (Culicidae) - (female imago), Elst (Gld), the Netherlands.jpg
+  - Author: This image is created by user B. Schoenmakers at Waarneming.nl , a source of nature observations in the Netherlands.
+  - Source: https://commons.wikimedia.org/wiki/File:Culex_pipiens_-_torrentium_(Culicidae)_-_(female_imago),_Elst_(Gld),_the_Netherlands.jpg
+  - Licence: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)
 - **images/photos/raccoon-9.webp** — File:0 Procyon lotor - Raton laveur commun (1).JPG
   - Author: Jean-Pol GRANDMONT
   - Source: https://commons.wikimedia.org/wiki/File:0_Procyon_lotor_-_Raton_laveur_commun_(1).JPG
@@ -686,6 +730,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Flocci Nivis
   - Source: https://commons.wikimedia.org/wiki/File:20180415_Vicugna_pacos_01.jpg
   - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- **images/photos/bat-4.webp** — File:Pipistrellus pygmaeus on hand.jpg
+  - Author: Krzysztof1243
+  - Source: https://commons.wikimedia.org/wiki/File:Pipistrellus_pygmaeus_on_hand.jpg
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
 - **images/photos/beaver-2.webp** — File:Bever - Eurasian beaver - Castor fiber 6.jpg
   - Author: Bouke ten Cate
   - Source: https://commons.wikimedia.org/wiki/File:Bever_-_Eurasian_beaver_-_Castor_fiber_6.jpg
@@ -694,9 +742,25 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Sunny365days
   - Source: https://commons.wikimedia.org/wiki/File:Castor_fiber_IMG_5971_01.jpg
   - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- **images/photos/bee-7.webp** — File:20200530 Apis mellifera 08.jpg
+  - Author: Flocci Nivis
+  - Source: https://commons.wikimedia.org/wiki/File:20200530_Apis_mellifera_08.jpg
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- **images/photos/beetle-7.webp** — File:Carabus pedemontanus ssp. omensis.jpg
+  - Author: Bernard Dupont
+  - Source: https://commons.wikimedia.org/wiki/File:Carabus_pedemontanus_ssp._omensis.jpg
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
 - **images/photos/bison-7.webp** — File:20201014 Bison bonasus 03.jpg
   - Author: Flocci Nivis
   - Source: https://commons.wikimedia.org/wiki/File:20201014_Bison_bonasus_03.jpg
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- **images/photos/caterpillar-9.webp** — File:Acosmeryx anceus larva from Ranni, Kerala, India.jpg
+  - Author: Pranav Chandra Bose
+  - Source: https://commons.wikimedia.org/wiki/File:Acosmeryx_anceus_larva_from_Ranni,_Kerala,_India.jpg
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- **images/photos/coral-7.webp** — File:Coral Chimera Acropora kenti by SciReef.jpg
+  - Author: MolaAcropora
+  - Source: https://commons.wikimedia.org/wiki/File:Coral_Chimera_Acropora_kenti_by_SciReef.jpg
   - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
 - **images/photos/cow-5.webp** — File:20210810 Bos taurus 02.jpg
   - Author: Flocci Nivis
@@ -734,6 +798,14 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Trougnouf
   - Source: https://commons.wikimedia.org/wiki/File:Rock_dove_(Columba_livia)_walking_on_place_de_la_Bourse,_Brussels,_Belgium_(DSCF4422).jpg
   - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- **images/photos/dove-10.webp** — File:20201014 Columba livia 03.jpg
+  - Author: Flocci Nivis
+  - Source: https://commons.wikimedia.org/wiki/File:20201014_Columba_livia_03.jpg
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- **images/photos/dove-6.webp** — File:Portrait columba livia dove.jpg
+  - Author: Retro Lenses
+  - Source: https://commons.wikimedia.org/wiki/File:Portrait_columba_livia_dove.jpg
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
 - **images/photos/duck-4.webp** — File:Mallard (Anas platyrhynchos) male head.jpg
   - Author: Alexis Lours
   - Source: https://commons.wikimedia.org/wiki/File:Mallard_(Anas_platyrhynchos)_male_head.jpg
@@ -741,6 +813,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/fox-9.webp** — File:Rode vos - red fox - Vulpes vulpes 7.jpg
   - Author: BouketenCate
   - Source: https://commons.wikimedia.org/wiki/File:Rode_vos_-_red_fox_-_Vulpes_vulpes_7.jpg
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- **images/photos/frog-9.webp** — File:Junger Grasfrosch (Rana temporaria) in Buchenlaub im Naturpark Pfälzerwald.jpg
+  - Author: Stephan Sprinz
+  - Source: https://commons.wikimedia.org/wiki/File:Junger_Grasfrosch_(Rana_temporaria)_in_Buchenlaub_im_Naturpark_Pf%C3%A4lzerwald.jpg
   - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
 - **images/photos/giraffe-10.webp** — File:Giraffa giraffa giraffa 377077570.jpg
   - Author: linkie
@@ -758,6 +834,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Dr. Raju Kasambe
   - Source: https://commons.wikimedia.org/wiki/File:Jamnapari_Breed_Indian_Domestic_Goat_Capra_hircus_DSCN3505_(9).jpg
   - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- **images/photos/hoopoe-10.webp** — File:Upupa epops (x2).jpg
+  - Author: Sonya Nefedova
+  - Source: https://commons.wikimedia.org/wiki/File:Upupa_epops_(x2).jpg
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
 - **images/photos/jaguar-6.webp** — File:Panthera onca 111593872.jpg
   - Author: Mark Bolnik
   - Source: https://commons.wikimedia.org/wiki/File:Panthera_onca_111593872.jpg
@@ -770,6 +850,14 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Felicia Seichter
   - Source: https://commons.wikimedia.org/wiki/File:Aurelia_aurita_108506307.jpg
   - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- **images/photos/jellyfish-4.webp** — File:Aurelia aurita 111865731.jpg
+  - Author: Jan Ebr
+  - Source: https://commons.wikimedia.org/wiki/File:Aurelia_aurita_111865731.jpg
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- **images/photos/jellyfish-5.webp** — File:Aurelia aurita 126921382.jpg
+  - Author: marina_sad
+  - Source: https://commons.wikimedia.org/wiki/File:Aurelia_aurita_126921382.jpg
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
 - **images/photos/koala-8.webp** — File:Phascolarctos cinereus ssp. victor.jpg
   - Author: Graeme Lunt
   - Source: https://commons.wikimedia.org/wiki/File:Phascolarctos_cinereus_ssp._victor.jpg
@@ -781,6 +869,22 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/ladybug-3.webp** — File:20210409 Coccinella septempunctata 01.jpg
   - Author: Flocci Nivis
   - Source: https://commons.wikimedia.org/wiki/File:20210409_Coccinella_septempunctata_01.jpg
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- **images/photos/ladybug-5.webp** — File:Coccinella septempunctata 117254759.jpg
+  - Author: Cole Shoemaker
+  - Source: https://commons.wikimedia.org/wiki/File:Coccinella_septempunctata_117254759.jpg
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- **images/photos/ladybug-7.webp** — File:Coccinella septempunctata - Janaury 2023 - Sarah Stierch.jpg
+  - Author: Missvain
+  - Source: https://commons.wikimedia.org/wiki/File:Coccinella_septempunctata_-_Janaury_2023_-_Sarah_Stierch.jpg
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- **images/photos/ladybug-8.webp** — File:Coccinella septempunctata 117378715.jpg
+  - Author: Sue Ann (Suna) Kendall
+  - Source: https://commons.wikimedia.org/wiki/File:Coccinella_septempunctata_117378715.jpg
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- **images/photos/ladybug-9.webp** — File:Coccinella septempunctata 191796731.jpg
+  - Author: Steven Lamonde
+  - Source: https://commons.wikimedia.org/wiki/File:Coccinella_septempunctata_191796731.jpg
   - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
 - **images/photos/lizard-1.webp** — File:Tyrrhenian wall lizard 03.jpg
   - Author: EliasSwagolias
@@ -797,6 +901,14 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/lobster-3.webp** — File:Homard européen (Homarus gammarus) (Ifremer 00728-84037 - 39198).jpg
   - Author: Olivier Dugornay
   - Source: https://commons.wikimedia.org/wiki/File:Homard_europ%C3%A9en_(Homarus_gammarus)_(Ifremer_00728-84037_-_39198).jpg
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- **images/photos/lobster-4.webp** — File:Homarus gammarus 70180761.jpg
+  - Author: Bernard Picton
+  - Source: https://commons.wikimedia.org/wiki/File:Homarus_gammarus_70180761.jpg
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- **images/photos/lobster-5.webp** — File:Homard (Homarus gammarus) à l'entrée de son trou (Ifremer 00669-78066).jpg
+  - Author: Xavier Caisey
+  - Source: https://commons.wikimedia.org/wiki/File:Homard_(Homarus_gammarus)_%C3%A0_l%27entr%C3%A9e_de_son_trou_(Ifremer_00669-78066).jpg
   - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
 - **images/photos/moose-9.webp** — File:Alces alces, female, Fokstumyra naturreservat, Norway 4.jpg
   - Author: Bouke ten Cate
@@ -858,6 +970,26 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Ludivine Lamare
   - Source: https://commons.wikimedia.org/wiki/File:Buthus_occitanus_395435458.jpg
   - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- **images/photos/scorpion-6.webp** — File:Androctonus amoreuxi 15066958.jpg
+  - Author: Valentin Moser
+  - Source: https://commons.wikimedia.org/wiki/File:Androctonus_amoreuxi_15066958.jpg
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- **images/photos/scorpion-7.webp** — File:Androctonus australis in Tunisia.jpg
+  - Author: Julien Renoult
+  - Source: https://commons.wikimedia.org/wiki/File:Androctonus_australis_in_Tunisia.jpg
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- **images/photos/scorpion-8.webp** — File:Black fat-tailed scorpion (Androctonus bicolor) in Israel.jpg
+  - Author: משה נאמן
+  - Source: https://commons.wikimedia.org/wiki/File:Black_fat-tailed_scorpion_(Androctonus_bicolor)_in_Israel.jpg
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- **images/photos/seagull-8.webp** — File:Silbermöwe (Larus argentatus) auf Spiekeroog 05.jpg
+  - Author: Stephan Sprinz
+  - Source: https://commons.wikimedia.org/wiki/File:Silberm%C3%B6we_(Larus_argentatus)_auf_Spiekeroog_05.jpg
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- **images/photos/seagull-9.webp** — File:Larus argentatus - Mewa srebrzysta.jpg
+  - Author: Jg44.89
+  - Source: https://commons.wikimedia.org/wiki/File:Larus_argentatus_-_Mewa_srebrzysta.jpg
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
 - **images/photos/seahorse-1.webp** — File:Hippocampus guttulatus head.jpg
   - Author: jujurenoult
   - Source: https://commons.wikimedia.org/wiki/File:Hippocampus_guttulatus_head.jpg
@@ -886,6 +1018,14 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Holger Krisp
   - Source: https://commons.wikimedia.org/wiki/File:Kleine_Felsengarnele_Palaemon_elegans.jpg
   - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- **images/photos/shrimp-4.webp** — File:Petites crevettes roses (Palaemon elegans) (Ifremer 00552-66358 - 50385).jpg
+  - Author: Olivier Dugornay (IFREMER, Pôle Images, Centre Bretagne - ZI de la Pointe du Diable - CS 10070 - 29280 Plouzané, France)
+  - Source: https://commons.wikimedia.org/wiki/File:Petites_crevettes_roses_(Palaemon_elegans)_(Ifremer_00552-66358_-_50385).jpg
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- **images/photos/shrimp-8.webp** — File:Petites crevettes roses juvéniles (Palaemon elegans) (Ifremer 00944-105549 - 54485).jpg
+  - Author: Nastasja Terrom (IFREMER, Pôle Ifremer par le mot et l'image, Centre Bretagne - ZI de la Pointe du Diable - CS 10070 - 29280 Plouzané, France)
+  - Source: https://commons.wikimedia.org/wiki/File:Petites_crevettes_roses_juv%C3%A9niles_(Palaemon_elegans)_(Ifremer_00944-105549_-_54485).jpg
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
 - **images/photos/skunk-8.webp** — File:Mephitis mephitis Striped skunk alerted Las Trampas.jpg
   - Author: Dcrjsr
   - Source: https://commons.wikimedia.org/wiki/File:Mephitis_mephitis_Striped_skunk_alerted_Las_Trampas.jpg
@@ -902,6 +1042,14 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Gerry van Tonder
   - Source: https://commons.wikimedia.org/wiki/File:Bradypus_tridactylus_51125965.jpg
   - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- **images/photos/sparrow-5.webp** — File:Passer montanus malaccensis @ Kuala Lumpur, Malaysia (1).jpg
+  - Author: Peter P. Othagoer
+  - Source: https://commons.wikimedia.org/wiki/File:Passer_montanus_malaccensis_@_Kuala_Lumpur,_Malaysia_(1).jpg
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- **images/photos/squid-6.webp** — File:Bigfin reef squid (Sepioteuthis lessoniana).jpg
+  - Author: Evan Baldonado
+  - Source: https://commons.wikimedia.org/wiki/File:Bigfin_reef_squid_(Sepioteuthis_lessoniana).jpg
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
 - **images/photos/squirrel-10.webp** — File:Eekhoorn - red squirrel - Sciurus vulgaris 2.jpg
   - Author: Bouke ten Cate
   - Source: https://commons.wikimedia.org/wiki/File:Eekhoorn_-_red_squirrel_-_Sciurus_vulgaris_2.jpg
@@ -910,6 +1058,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Pablo
   - Source: https://commons.wikimedia.org/wiki/File:Ramphastos_toco_407212656.jpg
   - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- **images/photos/turtle-9.webp** — File:Chelonia mydas 177695655.jpg
+  - Author: Pauline Walsh Jacobson
+  - Source: https://commons.wikimedia.org/wiki/File:Chelonia_mydas_177695655.jpg
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
 - **images/photos/woodpecker-2.webp** — File:Dendrocopos major 108591372.jpg
   - Author: Andrew Bazdyrev
   - Source: https://commons.wikimedia.org/wiki/File:Dendrocopos_major_108591372.jpg
@@ -917,6 +1069,14 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/woodpecker-3.webp** — File:Dendrocopos major 108591347.jpg
   - Author: Andrew Bazdyrev
   - Source: https://commons.wikimedia.org/wiki/File:Dendrocopos_major_108591347.jpg
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- **images/photos/woodpecker-7.webp** — File:Dendrocopos major DSCN8790-01.jpg
+  - Author: Jaana Siitonen
+  - Source: https://commons.wikimedia.org/wiki/File:Dendrocopos_major_DSCN8790-01.jpg
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- **images/photos/woodpecker-8.webp** — File:Dendrocopos major 121640527.jpg
+  - Author: ognevit
+  - Source: https://commons.wikimedia.org/wiki/File:Dendrocopos_major_121640527.jpg
   - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
 
 ## CC BY-SA 2.0
@@ -945,6 +1105,14 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Sander van der Wel
   - Source: https://commons.wikimedia.org/wiki/File:Sus_scrofa_piglet.jpg
   - Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+- **images/photos/boar-4.webp** — File:Wild Boar - Sus scrofa (44068255724).jpg
+  - Author: Björn S...
+  - Source: https://commons.wikimedia.org/wiki/File:Wild_Boar_-_Sus_scrofa_(44068255724).jpg
+  - Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+- **images/photos/caterpillar-10.webp** — File:Oruga - Hyles euphorbiae (larva) (1695726976).jpg
+  - Author: Ferran Pestaña from Barcelona, España
+  - Source: https://commons.wikimedia.org/wiki/File:Oruga_-_Hyles_euphorbiae_(larva)_(1695726976).jpg
+  - Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
 - **images/photos/cheetah-4.webp** — File:Acinonyx jubatus -Southern Namibia-8.jpg
   - Author: Joachim Huber
   - Source: https://commons.wikimedia.org/wiki/File:Acinonyx_jubatus_-Southern_Namibia-8.jpg
@@ -952,6 +1120,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/chipmunk-7.webp** — File:Eastern Chipmunk (Tamias striatus) - 52164471737.jpg
   - Author: wackybadger
   - Source: https://commons.wikimedia.org/wiki/File:Eastern_Chipmunk_(Tamias_striatus)_-_52164471737.jpg
+  - Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+- **images/photos/cricket-4.webp** — File:Gryllus campestris female (4724690375).jpg
+  - Author: Gilles San Martin from Namur, Belgium
+  - Source: https://commons.wikimedia.org/wiki/File:Gryllus_campestris_female_(4724690375).jpg
   - Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
 - **images/photos/crocodile-9.webp** — File:Nile crocodile (Crocodylus niloticus) - 51113004389.jpg
   - Author: Bernard DUPONT
@@ -964,6 +1136,18 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/dog-8.webp** — File:2017-05-01 AT Wien 02 Leopoldstadt, Prater, Canis lupus familiaris (51363929499).jpg
   - Author: Paul Korecky
   - Source: https://commons.wikimedia.org/wiki/File:2017-05-01_AT_Wien_02_Leopoldstadt,_Prater,_Canis_lupus_familiaris_(51363929499).jpg
+  - Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+- **images/photos/dove-4.webp** — File:Hill Pigeons (Columba rupestris) and a Rock Dove (Columba livia), Gojal, Gilgit-Baltistan, Pakistan (26848688349).jpg
+  - Author: Imran Shah from Islamabad, Pakistan
+  - Source: https://commons.wikimedia.org/wiki/File:Hill_Pigeons_(Columba_rupestris)_and_a_Rock_Dove_(Columba_livia),_Gojal,_Gilgit-Baltistan,_Pakistan_(26848688349).jpg
+  - Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+- **images/photos/dove-5.webp** — File:Rock Dove (Columba livia), Sumar, Kohistan, Pakistan (53855933122).jpg
+  - Author: Birds of Gilgit-Baltistan from Aliabad, Hunza, Pakistan
+  - Source: https://commons.wikimedia.org/wiki/File:Rock_Dove_(Columba_livia),_Sumar,_Kohistan,_Pakistan_(53855933122).jpg
+  - Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+- **images/photos/dove-7.webp** — File:Rock Dove (Columba livia), Northdale - geograph.org.uk - 4752153.jpg
+  - Author: Mike Pennington
+  - Source: https://commons.wikimedia.org/wiki/File:Rock_Dove_(Columba_livia),_Northdale_-_geograph.org.uk_-_4752153.jpg
   - Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
 - **images/photos/eagle-6.webp** — File:Maakotka (Aquila chrysaetos) by Jarkko Järvinen.jpg
   - Author: Jarkko Järvinen
@@ -993,6 +1177,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Bernard DUPONT
   - Source: https://commons.wikimedia.org/wiki/File:Spotted_Hyena_(Crocuta_crocuta)_walking_to_the_waterhole.jpg
   - Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+- **images/photos/ladybug-6.webp** — File:Seven-spot ladybird (Coccinella septempunctata) (8893001521).jpg
+  - Author: Pavel Kirillov from St.Petersburg, Russia
+  - Source: https://commons.wikimedia.org/wiki/File:Seven-spot_ladybird_(Coccinella_septempunctata)_(8893001521).jpg
+  - Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
 - **images/photos/llama-9.webp** — File:Llama (Lama glama) (19692833269).jpg
   - Author: Peter O'Connor aka anemoneprojectors
   - Source: https://commons.wikimedia.org/wiki/File:Llama_(Lama_glama)_(19692833269).jpg
@@ -1004,6 +1192,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/monkey-9.webp** — File:Macaca fuscata meditation.jpg
   - Author: Daisuke tashiro from Japan
   - Source: https://commons.wikimedia.org/wiki/File:Macaca_fuscata_meditation.jpg
+  - Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+- **images/photos/mosquito-5.webp** — File:Female Culex pipiens mosquito (6982917253).jpg
+  - Author: Andy Murray
+  - Source: https://commons.wikimedia.org/wiki/File:Female_Culex_pipiens_mosquito_(6982917253).jpg
   - Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
 - **images/photos/octopus-3.webp** — File:Octopus (28836592458).jpg
   - Author: Ansgar Gruber
@@ -1033,9 +1225,21 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: AnemoneProjectors ( talk )
   - Source: https://commons.wikimedia.org/wiki/File:Rattus_norvegicus_-Fairlands_Valley_Park,_Stevenage,_England-8.jpg
   - Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+- **images/photos/rat-6.webp** — File:Common Rat (Rattus norvegicus) (53522850587).jpg
+  - Author: Bernard DUPONT from FRANCE
+  - Source: https://commons.wikimedia.org/wiki/File:Common_Rat_(Rattus_norvegicus)_(53522850587).jpg
+  - Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+- **images/photos/rat-7.webp** — File:2018-05-20 AT Wien 13 Hietzing, Tiergarten Schönbrunn, Rattus norvegicus forma domestica (47863821651).jpg
+  - Author: Paul Korecky
+  - Source: https://commons.wikimedia.org/wiki/File:2018-05-20_AT_Wien_13_Hietzing,_Tiergarten_Sch%C3%B6nbrunn,_Rattus_norvegicus_forma_domestica_(47863821651).jpg
+  - Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
 - **images/photos/rooster-5.webp** — File:Gallus gallus, red junglefowl (non domestic) - Khao Yai National Park (11882083433).jpg
   - Author: Rushen
   - Source: https://commons.wikimedia.org/wiki/File:Gallus_gallus,_red_junglefowl_(non_domestic)_-_Khao_Yai_National_Park_(11882083433).jpg
+  - Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+- **images/photos/seahorse-8.webp** — File:Spotted seahorse (Hippocampus kuda) (40554459970).jpg
+  - Author: Rickard Zerpe
+  - Source: https://commons.wikimedia.org/wiki/File:Spotted_seahorse_(Hippocampus_kuda)_(40554459970).jpg
   - Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
 - **images/photos/shark-3.webp** — File:Great White Shark (Carcharodon carcharias) (32872319266).jpg
   - Author: Bernard DUPONT from FRANCE
@@ -1048,6 +1252,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/sloth-2.webp** — File:Brown-throated Three-toed Sloth (Bradypus variegatus) on the trail ... (52373236029).jpg
   - Author: Bernard DUPONT from FRANCE
   - Source: https://commons.wikimedia.org/wiki/File:Brown-throated_Three-toed_Sloth_(Bradypus_variegatus)_on_the_trail_..._(52373236029).jpg
+  - Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+- **images/photos/squid-10.webp** — File:Bigfin reef squid (Sepioteuthis lessoniana) (14387776366).jpg
+  - Author: Rickard Zerpe
+  - Source: https://commons.wikimedia.org/wiki/File:Bigfin_reef_squid_(Sepioteuthis_lessoniana)_(14387776366).jpg
   - Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
 - **images/photos/squid-2.webp** — File:Loligo vulgaris. Sala Maremagnum. Aquarium Finisterrae. MC2.jpg
   - Author: Museos Científicos Coruñeses
@@ -1089,6 +1297,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Fernando Flores
   - Source: https://commons.wikimedia.org/wiki/File:Humpback_whale_-_Ballena_jorobada_(Megaptera_novaeangliae).jpg
   - Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+- **images/photos/worm-5.webp** — File:Earthworm on earth - heart.jpg
+  - Author: pfly
+  - Source: https://commons.wikimedia.org/wiki/File:Earthworm_on_earth_-_heart.jpg
+  - Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
 - **images/photos/yak-6.webp** — File:Bos grunniens at Letdar on Annapurna Circuit.jpg
   - Author: travelwayoflife
   - Source: https://commons.wikimedia.org/wiki/File:Bos_grunniens_at_Letdar_on_Annapurna_Circuit.jpg
@@ -1119,6 +1331,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Francisco M. Marzoa Alonso
   - Source: https://commons.wikimedia.org/wiki/File:CrowHeadClosed1.jpg
   - Licence: CC BY-SA 2.5 (https://creativecommons.org/licenses/by-sa/2.5)
+- **images/photos/crow-9.webp** — File:Rabenkrähe Corvus corone Richard Bartz.jpg
+  - Author: This picture was realized by Richard Bartz by using a Canon EF 70-300mm f/4-5.6 IS USM Lens
+  - Source: https://commons.wikimedia.org/wiki/File:Rabenkr%C3%A4he_Corvus_corone_Richard_Bartz.jpg
+  - Licence: CC BY-SA 2.5 (https://creativecommons.org/licenses/by-sa/2.5)
 - **images/photos/deer-10.webp** — File:Rotwild, Cervus elaphus 09.JPG
   - Author: Böhringer Friedrich
   - Source: https://commons.wikimedia.org/wiki/File:Rotwild,_Cervus_elaphus_09.JPG
@@ -1134,6 +1350,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/fox-8.webp** — File:Rotfuchs, Vulpes vulpes 1.JPG
   - Author: Böhringer Friedrich
   - Source: https://commons.wikimedia.org/wiki/File:Rotfuchs,_Vulpes_vulpes_1.JPG
+  - Licence: CC BY-SA 2.5 (https://creativecommons.org/licenses/by-sa/2.5)
+- **images/photos/frog-7.webp** — File:Rana temporaria 3.jpg
+  - Author: Richard Bartz, Munich Makro Freak
+  - Source: https://commons.wikimedia.org/wiki/File:Rana_temporaria_3.jpg
   - Licence: CC BY-SA 2.5 (https://creativecommons.org/licenses/by-sa/2.5)
 - **images/photos/giraffe-2.webp** — File:Giraffe Ithala KZN South Africa Luca Galuzzi 2004.JPG
   - Author: Luca Galuzzi ( Lucag )
@@ -1154,6 +1374,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/snake-8.webp** — File:Ringelnatter, Natrix natrix mit Teichmolch 3.JPG
   - Author: Böhringer Friedrich
   - Source: https://commons.wikimedia.org/wiki/File:Ringelnatter,_Natrix_natrix_mit_Teichmolch_3.JPG
+  - Licence: CC BY-SA 2.5 (https://creativecommons.org/licenses/by-sa/2.5)
+- **images/photos/sparrow-6.webp** — File:Passer domesticus 04.jpg
+  - Author: Arnold Paul
+  - Source: https://commons.wikimedia.org/wiki/File:Passer_domesticus_04.jpg
   - Licence: CC BY-SA 2.5 (https://creativecommons.org/licenses/by-sa/2.5)
 
 ## CC BY-SA 3.0
@@ -1180,6 +1404,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Unknown
   - Source: https://commons.wikimedia.org/wiki/File:Pipistrellus_pipistrellus_lateral.jpg
   - Licence: CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/)
+- **images/photos/bat-9.webp** — File:Myotis myotis - MUSE.jpg
+  - Author: Unknown
+  - Source: https://commons.wikimedia.org/wiki/File:Myotis_myotis_-_MUSE.jpg
+  - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
 - **images/photos/bear-6.webp** — File:Ursus arctos Ähtäri.jpg
   - Author: kallerna
   - Source: https://commons.wikimedia.org/wiki/File:Ursus_arctos_%C3%84ht%C3%A4ri.jpg
@@ -1191,6 +1419,14 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/beaver-7.webp** — File:Castor fiber (bóbr europejski).jpg
   - Author: Tomek Goździewicz
   - Source: https://commons.wikimedia.org/wiki/File:Castor_fiber_(b%C3%B3br_europejski).jpg
+  - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- **images/photos/bee-4.webp** — File:Apis mellifera 2013 Zurich 2.jpg
+  - Author: Sputniktilt
+  - Source: https://commons.wikimedia.org/wiki/File:Apis_mellifera_2013_Zurich_2.jpg
+  - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- **images/photos/bee-5.webp** — File:Apis mellifera qtl1.jpg
+  - Author: Quartl
+  - Source: https://commons.wikimedia.org/wiki/File:Apis_mellifera_qtl1.jpg
   - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
 - **images/photos/bison-5.webp** — File:Bison bison - 01.jpg
   - Author: Carlos Delgado
@@ -1211,6 +1447,22 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/butterfly-2.webp** — File:Papilio machaon - Swallowtail 1.jpg
   - Author: Zeynel Cebeci
   - Source: https://commons.wikimedia.org/wiki/File:Papilio_machaon_-_Swallowtail_1.jpg
+  - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- **images/photos/butterfly-4.webp** — File:Mariposa monarca (Danaus plexippus), Jardín Botánico de Múnich, Alemania, 2013-01-27, DD 01.JPG
+  - Author: Diego Delso
+  - Source: https://commons.wikimedia.org/wiki/File:Mariposa_monarca_(Danaus_plexippus),_Jard%C3%ADn_Bot%C3%A1nico_de_M%C3%BAnich,_Alemania,_2013-01-27,_DD_01.JPG
+  - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- **images/photos/butterfly-5.webp** — File:Papilio machaon, Livorno.jpg
+  - Author: Lucarelli
+  - Source: https://commons.wikimedia.org/wiki/File:Papilio_machaon,_Livorno.jpg
+  - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- **images/photos/butterfly-6.webp** — File:Flying Swallowtail (Papilio machaon).jpg
+  - Author: Ввласенко
+  - Source: https://commons.wikimedia.org/wiki/File:Flying_Swallowtail_(Papilio_machaon).jpg
+  - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- **images/photos/butterfly-9.webp** — File:Male monarch butterfly (Danaus plexippus), about to take first flight.jpg
+  - Author: Avenue
+  - Source: https://commons.wikimedia.org/wiki/File:Male_monarch_butterfly_(Danaus_plexippus),_about_to_take_first_flight.jpg
   - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
 - **images/photos/camel-10.webp** — File:Camelus dromedarius près de Mérindol.JPG
   - Author: Vi..Cult...
@@ -1236,6 +1488,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Brocken Inaglory
   - Source: https://commons.wikimedia.org/wiki/File:Tent_caterpillar_original.jpg
   - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- **images/photos/caterpillar-4.webp** — File:Papilio machaon larva large.jpg
+  - Author: self
+  - Source: https://commons.wikimedia.org/wiki/File:Papilio_machaon_larva_large.jpg
+  - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
 - **images/photos/chipmunk-4.webp** — File:Tamias striatus CT.jpg
   - Author: Cephas
   - Source: https://commons.wikimedia.org/wiki/File:Tamias_striatus_CT.jpg
@@ -1244,9 +1500,21 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Nick Hobgood
   - Source: https://commons.wikimedia.org/wiki/File:Amphiprion_ocellaris_(Clown_anemonefish)_by_Nick_Hobgood.jpg
   - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- **images/photos/clownfish-10.webp** — File:Amphiprion ocellaris - 5912.jpg
+  - Author: Amada44
+  - Source: https://commons.wikimedia.org/wiki/File:Amphiprion_ocellaris_-_5912.jpg
+  - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
 - **images/photos/clownfish-3.webp** — File:Amphiprion ocellaris (Clown anemonefish) Nemo.jpg
   - Author: Nhobgood Nick Hobgood
   - Source: https://commons.wikimedia.org/wiki/File:Amphiprion_ocellaris_(Clown_anemonefish)_Nemo.jpg
+  - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- **images/photos/coral-4.webp** — File:Acropora digitifera Réunion.jpg
+  - Author: Philippe Bourjon
+  - Source: https://commons.wikimedia.org/wiki/File:Acropora_digitifera_R%C3%A9union.jpg
+  - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- **images/photos/cricket-8.webp** — File:Gryllus campestris 03.JPG
+  - Author: hamon jp
+  - Source: https://commons.wikimedia.org/wiki/File:Gryllus_campestris_03.JPG
   - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
 - **images/photos/crocodile-6.webp** — File:Crocodylus niloticus - Rancho Texas Park - Tías - Lanzarote -PC15.jpg
   - Author: Luis Miguel Bugallo Sánchez (Lmbuga)
@@ -1255,6 +1523,14 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/crocodile-8.webp** — File:Crocodylus niloticus - Oasis Park - 001.jpg
   - Author: H. Zell
   - Source: https://commons.wikimedia.org/wiki/File:Crocodylus_niloticus_-_Oasis_Park_-_001.jpg
+  - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- **images/photos/crow-4.webp** — File:Annecy - Corvus Corone - 20111230 - 02.JPG
+  - Author: PierreSelim
+  - Source: https://commons.wikimedia.org/wiki/File:Annecy_-_Corvus_Corone_-_20111230_-_02.JPG
+  - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- **images/photos/crow-7.webp** — File:Carrion Crow (Corvus corone) Pimlico.jpg
+  - Author: Charles J. Sharp
+  - Source: https://commons.wikimedia.org/wiki/File:Carrion_Crow_(Corvus_corone)_Pimlico.jpg
   - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
 - **images/photos/deer-3.webp** — File:Cervus elaphus Luc Viatour 2.jpg
   - Author: Lviatour
@@ -1332,6 +1608,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: JDP90 (Joydeep)
   - Source: https://commons.wikimedia.org/wiki/File:Musca_domestica,_Burdwan,_West_Bengal,_India_12_03_2012_(2).JPG
   - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- **images/photos/fly-5.webp** — File:Calliphora vomitoria Portrait.jpg
+  - Author: JJ Harrison ( https://www.jjharrison.com.au/ )
+  - Source: https://commons.wikimedia.org/wiki/File:Calliphora_vomitoria_Portrait.jpg
+  - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
 - **images/photos/fox-5.webp** — File:Red Fox (Vulpes vulpes) (4).jpg
   - Author: Ken Billington
   - Source: https://commons.wikimedia.org/wiki/File:Red_Fox_(Vulpes_vulpes)_(4).jpg
@@ -1347,6 +1627,18 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/frog-1.webp** — File:Rana temporaria portrait 01.JPG
   - Author: Uoaei1
   - Source: https://commons.wikimedia.org/wiki/File:Rana_temporaria_portrait_01.JPG
+  - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- **images/photos/frog-4.webp** — File:Dixi-Rana temporaria.jpg
+  - Author: Monika Betley
+  - Source: https://commons.wikimedia.org/wiki/File:Dixi-Rana_temporaria.jpg
+  - Licence: CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/)
+- **images/photos/frog-6.webp** — File:Rana temporaria-070.jpg
+  - Author: Danny S.
+  - Source: https://commons.wikimedia.org/wiki/File:Rana_temporaria-070.jpg
+  - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- **images/photos/frog-8.webp** — File:AD2009Sep15 Rana temporaria 01.jpg
+  - Author: Bernie
+  - Source: https://commons.wikimedia.org/wiki/File:AD2009Sep15_Rana_temporaria_01.jpg
   - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
 - **images/photos/giraffe-4.webp** — File:Giraffa camelopardalis angolensis (courting).jpg
   - Author: Hans Hillewaert
@@ -1444,6 +1736,14 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: H. Zell
   - Source: https://commons.wikimedia.org/wiki/File:Hippopotamus_amphibius_-_Karlsruhe_Zoo.jpg
   - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- **images/photos/hoopoe-6.webp** — File:Upupa epops - Wilhelma 01.jpg
+  - Author: H. Zell
+  - Source: https://commons.wikimedia.org/wiki/File:Upupa_epops_-_Wilhelma_01.jpg
+  - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- **images/photos/hoopoe-7.webp** — File:Upupa epops 2 Luc Viatour.jpg
+  - Author: Luc Viatour
+  - Source: https://commons.wikimedia.org/wiki/File:Upupa_epops_2_Luc_Viatour.jpg
+  - Licence: CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/)
 - **images/photos/horse-9.webp** — File:Gettorf - Tierpark - Equus ferus caballus 02 ies.jpg
   - Author: Frank Vincentz
   - Source: https://commons.wikimedia.org/wiki/File:Gettorf_-_Tierpark_-_Equus_ferus_caballus_02_ies.jpg
@@ -1499,6 +1799,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/llama-3.webp** — File:Llama in Ecuador.jpg
   - Author: Bernard Gagnon
   - Source: https://commons.wikimedia.org/wiki/File:Llama_in_Ecuador.jpg
+  - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- **images/photos/lobster-8.webp** — File:Homarus gammarus 01.JPG
+  - Author: H. Zell
+  - Source: https://commons.wikimedia.org/wiki/File:Homarus_gammarus_01.JPG
   - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
 - **images/photos/meerkat-3.webp** — File:Suricata suricatta - meerkat - suracte - Erdmännchen 02.jpg
   - Author: Norbert Nagel, Mörfelden-Walldorf, Germany
@@ -1616,6 +1920,14 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Brocken Inaglory
   - Source: https://commons.wikimedia.org/wiki/File:Arothron_hispidus_is_being_cleaned_by_Hawaiian_cleaner_wrasses,_Labroides_phthirophagus_1.jpg
   - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- **images/photos/pufferfish-7.webp** — File:Arothron nigropunctatus - Wilhelma 02.jpg
+  - Author: H. Zell
+  - Source: https://commons.wikimedia.org/wiki/File:Arothron_meleagris_-_Wilhelma_02.jpg
+  - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- **images/photos/pufferfish-9.webp** — File:Arothron hispidus Prague 2011 1.jpg
+  - Author: Karelj
+  - Source: https://commons.wikimedia.org/wiki/File:Arothron_hispidus_Prague_2011_1.jpg
+  - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
 - **images/photos/rabbit-10.webp** — File:Oryctolagus cuniculus (Germany,Norderney).jpg
   - Author: Thorsten Denhard
   - Source: https://commons.wikimedia.org/wiki/File:Oryctolagus_cuniculus_(Germany,Norderney).jpg
@@ -1632,6 +1944,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Carlos Delgado
   - Source: https://commons.wikimedia.org/wiki/File:Procyon_lotor_-_04.jpg
   - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- **images/photos/rat-8.webp** — File:Rattus norvegicus Sieg.jpg
+  - Author: Olbertz
+  - Source: https://commons.wikimedia.org/wiki/File:Rattus_norvegicus_Sieg.jpg
+  - Licence: CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/)
 - **images/photos/rhino-1.webp** — File:White rhinoceros head - Sofia zoo.jpg
   - Author: MrPanyGoff
   - Source: https://commons.wikimedia.org/wiki/File:White_rhinoceros_head_-_Sofia_zoo.jpg
@@ -1652,6 +1968,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: IssamBarhoumi
   - Source: https://commons.wikimedia.org/wiki/File:Buthus_occitanus_Paris.jpeg
   - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- **images/photos/scorpion-5.webp** — File:Androctonus Bicolor.jpg
+  - Author: דוד דוד.
+  - Source: https://commons.wikimedia.org/wiki/File:Androctonus_Bicolor.jpg
+  - Licence: CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/)
 - **images/photos/seagull-2.webp** — File:Seagull July 2014-2.jpg
   - Author: Alvesgaspar
   - Source: https://commons.wikimedia.org/wiki/File:Seagull_July_2014-2.jpg
@@ -1659,6 +1979,14 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/seagull-3.webp** — File:Head of European herring gull (Larus argentatus). Saint-Malo, France.jpg
   - Author: Ввласенко
   - Source: https://commons.wikimedia.org/wiki/File:Head_of_European_herring_gull_(Larus_argentatus)._Saint-Malo,_France.jpg
+  - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- **images/photos/seagull-6.webp** — File:Larus argentatus argenteus01.jpg
+  - Author: Lukasz Lukomski
+  - Source: https://commons.wikimedia.org/wiki/File:Larus_argentatus_argenteus01.jpg
+  - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- **images/photos/seahorse-7.webp** — File:Hippocampus kuda (Yellow estuary seahorse).jpg
+  - Author: Nhobgood Nick Hobgood
+  - Source: https://commons.wikimedia.org/wiki/File:Hippocampus_kuda_(Yellow_estuary_seahorse).jpg
   - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
 - **images/photos/seal-1.webp** — File:Harbour seal breast feeding 1150144.jpg
   - Author: Nevit Dilmen ( talk )
@@ -1676,6 +2004,18 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Pinky sl
   - Source: https://commons.wikimedia.org/wiki/File:Helix_pomatia_june01.JPG
   - Licence: CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/)
+- **images/photos/snail-4.webp** — File:Helix pomatia 002.JPG
+  - Author: H. Zell
+  - Source: https://commons.wikimedia.org/wiki/File:Helix_pomatia_002.JPG
+  - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- **images/photos/snail-7.webp** — File:Helix pomatia Russia.jpg
+  - Author: Le.Loup.Gris
+  - Source: https://commons.wikimedia.org/wiki/File:Helix_pomatia_Russia.jpg
+  - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- **images/photos/snail-8.webp** — File:Helix pomatia may 2008.JPG
+  - Author: Włodzimierz Wysocki
+  - Source: https://commons.wikimedia.org/wiki/File:Helix_pomatia_may_2008.JPG
+  - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
 - **images/photos/snake-5.webp** — File:Užovka obojková - Natrix natrix.jpg
   - Author: Vít Kršul
   - Source: https://commons.wikimedia.org/wiki/File:U%C5%BEovka_obojkov%C3%A1_-_Natrix_natrix.jpg
@@ -1687,6 +2027,14 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/spider-1.webp** — File:Araneus diadematus (Clerck, 1757).JPG
   - Author: Michael Gäbler
   - Source: https://commons.wikimedia.org/wiki/File:Araneus_diadematus_(Clerck,_1757).JPG
+  - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- **images/photos/squid-5.webp** — File:Sepioteuthis sepioidea (Caribbean Reef Squid).jpg
+  - Author: Nhobgood Nick Hobgood
+  - Source: https://commons.wikimedia.org/wiki/File:Sepioteuthis_sepioidea_(Caribbean_Reef_Squid).jpg
+  - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- **images/photos/squid-9.webp** — File:Bigfin Reef Squid (Sepioteuthis lessoniana) - GRB.JPG
+  - Author: George Berninger Jr.
+  - Source: https://commons.wikimedia.org/wiki/File:Bigfin_Reef_Squid_(Sepioteuthis_lessoniana)_-_GRB.JPG
   - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
 - **images/photos/squirrel-1.webp** — File:Squirrel closeup profile.gk.jpg
   - Author: grendel | khan
@@ -1740,6 +2088,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Holger Casselmann
   - Source: https://commons.wikimedia.org/wiki/File:Lumbricus_rubellus_HC1.jpg
   - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- **images/photos/worm-4.webp** — File:Earthworm 01.jpg
+  - Author: Rob Hille
+  - Source: https://commons.wikimedia.org/wiki/File:Earthworm_01.jpg
+  - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
 - **images/photos/yak-5.webp** — File:Bos grunniens at Yundrok Yumtso Lake.jpg
   - Author: Dennis G. Jarvis
   - Source: https://commons.wikimedia.org/wiki/File:Bos_grunniens_at_Yundrok_Yumtso_Lake.jpg
@@ -1761,6 +2113,13 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Source: https://commons.wikimedia.org/wiki/File:Equus_quagga_boehmi_-_R%C3%A9serve_africaine_de_Sigean.jpg
   - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
 
+## CC BY-SA 3.0 at
+
+- **images/photos/swan-7.webp** — File:Junger Höckerschwan, Cygnus olor 09.JPG
+  - Author: böhringer friedrich
+  - Source: https://commons.wikimedia.org/wiki/File:Junger_H%C3%B6ckerschwan,_Cygnus_olor_09.JPG
+  - Licence: CC BY-SA 3.0 at (https://creativecommons.org/licenses/by-sa/3.0/at/deed.en)
+
 ## CC BY-SA 3.0 au
 
 - **images/photos/koala-9.webp** — File:Phascolarctos cinereus at the National Zoo & Aquarium.jpg
@@ -1781,6 +2140,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/hedgehog-4.webp** — File:Close-up snout Erinaceus europaeus A 2011-05-12 HBP.jpg
   - Author: Helge Busch-Paulick
   - Source: https://commons.wikimedia.org/wiki/File:Close-up_snout_Erinaceus_europaeus_A_2011-05-12_HBP.jpg
+  - Licence: CC BY-SA 3.0 de (https://creativecommons.org/licenses/by-sa/3.0/de/deed.en)
+- **images/photos/lizard-7.webp** — File:Lacerta agilis LC0388.jpg
+  - Author: Jörg Hempel
+  - Source: https://commons.wikimedia.org/wiki/File:Lacerta_agilis_LC0388.jpg
   - Licence: CC BY-SA 3.0 de (https://creativecommons.org/licenses/by-sa/3.0/de/deed.en)
 
 ## CC BY-SA 3.0 es
@@ -1827,6 +2190,22 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Diego Delso
   - Source: https://commons.wikimedia.org/wiki/File:Hormiga_roja_de_la_madera_(Formica_rufa),_Hartelholz,_M%C3%BAnich,_Alemania,_2020-06-28,_DD_72-83_FS.jpg
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/ant-4.webp** — File:Formica rufa 2019-03-24 7893.jpg
+  - Author: Salicyna
+  - Source: https://commons.wikimedia.org/wiki/File:Formica_rufa_2019-03-24_7893.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/ant-5.webp** — File:Fourmi (Formica rufa) (5 dioptries).jpg
+  - Author: Gzen92
+  - Source: https://commons.wikimedia.org/wiki/File:Fourmi_(Formica_rufa)_(5_dioptries).jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/ant-6.webp** — File:Mravenec lesní (Formica rufa) v mraveništi u Ústí nad Labem.jpg
+  - Author: Topi Pigula
+  - Source: https://commons.wikimedia.org/wiki/File:Mravenec_lesn%C3%AD_(Formica_rufa)_v_mraveni%C5%A1ti_u_%C3%9Ast%C3%AD_nad_Labem.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/ant-7.webp** — File:Noordwijk - Behaarde rode bosmier (Formica rufa).jpg
+  - Author: Rudolphous
+  - Source: https://commons.wikimedia.org/wiki/File:Noordwijk_-_Behaarde_rode_bosmier_(Formica_rufa).jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/badger-1.webp** — File:European badger (Meles meles taxus) head Drenthe.jpg
   - Author: Charles J. Sharp
   - Source: https://commons.wikimedia.org/wiki/File:European_badger_(Meles_meles_taxus)_head_Drenthe.jpg
@@ -1846,6 +2225,14 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/bat-3.webp** — File:Myotis myotis Bad Orb.jpg
   - Author: Toter Alter Mann
   - Source: https://commons.wikimedia.org/wiki/File:Myotis_myotis_Bad_Orb.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/bat-5.webp** — File:Flat-headed Myotis (Myotis planiceps) 02.jpg
+  - Author: Juan Cruzado Cortés
+  - Source: https://commons.wikimedia.org/wiki/File:Flat-headed_Myotis_(Myotis_planiceps)_02.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/bat-8.webp** — File:Myotis myotis Großes Mausohr2.jpg
+  - Author: MissMhisi
+  - Source: https://commons.wikimedia.org/wiki/File:Myotis_myotis_Gro%C3%9Fes_Mausohr2.jpg
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/bear-1.webp** — File:Eurasian brown bear (Ursus arctos arctos) adult female head.jpg
   - Author: Charles J. Sharp
@@ -1891,6 +2278,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Wilfredor
   - Source: https://commons.wikimedia.org/wiki/File:Bee_in_Loto_in_Botanical_Garden_of_S%C3%A3o_Paulo.jpg
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/bee-10.webp** — File:Honigbiene (Apis mellifera) cosmos-20250815-RM-163237.jpg
+  - Author: Reinhold Möller Ermell
+  - Source: https://commons.wikimedia.org/wiki/File:Honigbiene_(Apis_mellifera)_cosmos-20250815-RM-163237.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/bee-2.webp** — File:Apis mellifera - Brassica napus - Valingu.jpg
   - Author: Ivar Leidus
   - Source: https://commons.wikimedia.org/wiki/File:Apis_mellifera_-_Brassica_napus_-_Valingu.jpg
@@ -1898,6 +2289,26 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/bee-3.webp** — File:Apis mellifera in Sundarbans National Park May 2025 by Tisha Mukherjee 01.jpg
   - Author: Tisha Mukherjee
   - Source: https://commons.wikimedia.org/wiki/File:Apis_mellifera_in_Sundarbans_National_Park_May_2025_by_Tisha_Mukherjee_01.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/bee-6.webp** — File:Apis mellifera on nepeta2.jpg
+  - Author: Tesla Delacroix
+  - Source: https://commons.wikimedia.org/wiki/File:Apis_mellifera_on_nepeta2.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/bee-8.webp** — File:Apis mellifera su foglia di alloro.jpg
+  - Author: Andrea Fabiani Ph
+  - Source: https://commons.wikimedia.org/wiki/File:Apis_mellifera_su_foglia_di_alloro.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/bee-9.webp** — File:Abeille méllifère sur une feuille (Apis mellifera).jpg
+  - Author: JackyM59
+  - Source: https://commons.wikimedia.org/wiki/File:Abeille_m%C3%A9llif%C3%A8re_sur_une_feuille_(Apis_mellifera).jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/beetle-5.webp** — File:Carabus (Neoplectes) martviliensis martviliensis 2.jpg
+  - Author: Cechenochilus
+  - Source: https://commons.wikimedia.org/wiki/File:Carabus_(Neoplectes)_martviliensis_martviliensis_2.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/beetle-6.webp** — File:Carabus imperialis.jpg
+  - Author: Avustfel
+  - Source: https://commons.wikimedia.org/wiki/File:Carabus_imperialis.jpg
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/bison-10.webp** — File:Bovidae Bison bison 4.jpg
   - Author: NasserHalaweh
@@ -1915,9 +2326,21 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Charles J. Sharp
   - Source: https://commons.wikimedia.org/wiki/File:Eurasian_wild_pigs_(Sus_scrofa_cristatus)_Yala.jpg
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/boar-5.webp** — File:Bayerischer Spessart Naturpark, Wildschwein (Sus scrofa).jpg
+  - Author: Thomas Fuhrmann
+  - Source: https://commons.wikimedia.org/wiki/File:Bayerischer_Spessart_Naturpark,_Wildschwein_(Sus_scrofa).jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/boar-6.webp** — File:Suidae Sus scrofa scrofa 4.jpg
+  - Author: NasserHalaweh
+  - Source: https://commons.wikimedia.org/wiki/File:Suidae_Sus_scrofa_scrofa_4.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/butterfly-3.webp** — File:Old World swallowtail (Papilio machaon gorganus) underside Hungary.jpg
   - Author: Charles J. Sharp
   - Source: https://commons.wikimedia.org/wiki/File:Old_World_swallowtail_(Papilio_machaon_gorganus)_underside_Hungary.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/butterfly-7.webp** — File:Papilio machaon - Schwalbenschwanz auf Gewöhnlichem Natternkopf -20190629-RM-163802.jpg
+  - Author: Ermell
+  - Source: https://commons.wikimedia.org/wiki/File:Papilio_machaon_-_Schwalbenschwanz_auf_Gew%C3%B6hnlichem_Natternkopf_-20190629-RM-163802.jpg
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/camel-1.webp** — File:Bactrian camel (Camelus bactrianus) - close-up.jpg
   - Author: AntanO
@@ -1958,6 +2381,18 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/caterpillar-3.webp** — File:Papilio machaon larva.jpg
   - Author: Zeynel Cebeci
   - Source: https://commons.wikimedia.org/wiki/File:Papilio_machaon_larva.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/caterpillar-6.webp** — File:Eumorpha achemon larva head.jpg
+  - Author: Jacy Lucier
+  - Source: https://commons.wikimedia.org/wiki/File:Eumorpha_achemon_larva_head.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/caterpillar-7.webp** — File:Poplar hawk-moth (Laothoe populi) late instar larva.jpg
+  - Author: Charles J. Sharp
+  - Source: https://commons.wikimedia.org/wiki/File:Poplar_hawk-moth_(Laothoe_populi)_late_instar_larva.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/caterpillar-8.webp** — File:Acherontia-Kadavoor-2016-06-23-001.jpg
+  - Author: Jeevan Jose, Kerala, India
+  - Source: https://commons.wikimedia.org/wiki/File:Acherontia-Kadavoor-2016-06-23-001.jpg
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/cheetah-1.webp** — File:037 Cheetah close-up in the Serengeti National Park Photo by Giles Laurent.jpg
   - Author: Giles Laurent
@@ -2023,9 +2458,33 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Diego Delso
   - Source: https://commons.wikimedia.org/wiki/File:Pez_payaso_com%C3%BAn_(Amphiprion_ocellaris)_en_una_an%C3%A9mona_magn%C3%ADfica_(Heteractis_magnifica),_Anilao,_Filipinas,_2023-08-22,_DD_08.jpg
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/clownfish-7.webp** — File:Amphiprion ocellaris in Ouwehands Dierenpark 03.jpg
+  - Author: FakirNL
+  - Source: https://commons.wikimedia.org/wiki/File:Amphiprion_ocellaris_in_Ouwehands_Dierenpark_03.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/clownfish-8.webp** — File:Common clownfish (Amphiprion ocellaris) Sydney Zoo 2023-03-08 A.jpg
+  - Author: Pelagic
+  - Source: https://commons.wikimedia.org/wiki/File:Common_clownfish_(Amphiprion_ocellaris)_Sydney_Zoo_2023-03-08_A.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/coral-10.webp** — File:Acropora palmata.jpg
+  - Author: Magnefl
+  - Source: https://commons.wikimedia.org/wiki/File:Acropora_palmata.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/coral-2.webp** — File:Bleached colony of Acropora coral.jpg
   - Author: Vardhanjp
   - Source: https://commons.wikimedia.org/wiki/File:Bleached_colony_of_Acropora_coral.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/coral-6.webp** — File:Acropora and Diver.jpg
+  - Author: Mudasir Zainuddin
+  - Source: https://commons.wikimedia.org/wiki/File:Acropora_and_Diver.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/coral-8.webp** — File:Coral (Acropora tenuis), Anilao, Filipinas, 2023-08-21, DD 70.jpg
+  - Author: Diego Delso
+  - Source: https://commons.wikimedia.org/wiki/File:Coral_(Acropora_tenuis),_Anilao,_Filipinas,_2023-08-21,_DD_70.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/coral-9.webp** — File:Acropora millepora Maldives.jpg
+  - Author: MDC Seamarc Maldives
+  - Source: https://commons.wikimedia.org/wiki/File:Acropora_millepora_Maldives.jpg
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/cow-10.webp** — File:Salzburg Zoo Hellbrunn Watusi cattle Bos taurus taurus watusi-0153.jpg
   - Author: Isiwal
@@ -2067,6 +2526,14 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Syrio
   - Source: https://commons.wikimedia.org/wiki/File:Gryllus_campestris_Sant%27Agata_05.jpg
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/cricket-7.webp** — File:Feldgrille (Gryllus campestris).jpg
+  - Author: Olga Ernst
+  - Source: https://commons.wikimedia.org/wiki/File:Feldgrille_(Gryllus_campestris).jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/cricket-9.webp** — File:Gryllus campestris (1).jpg
+  - Author: Слободан Стевчић
+  - Source: https://commons.wikimedia.org/wiki/File:Gryllus_campestris_(1).jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/crocodile-1.webp** — File:Mugger crocodile (Crocodylus palustris) head.jpg
   - Author: Charles J. Sharp
   - Source: https://commons.wikimedia.org/wiki/File:Mugger_crocodile_(Crocodylus_palustris)_head.jpg
@@ -2086,6 +2553,18 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/crocodile-7.webp** — File:Crocodylus niloticus im Kölner Zoo -20140321-RM-103830.jpg
   - Author: Ermell
   - Source: https://commons.wikimedia.org/wiki/File:Crocodylus_niloticus_im_K%C3%B6lner_Zoo_-20140321-RM-103830.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/crow-5.webp** — File:Corvus corone orientalis perching on a railing in Kyoto.jpg
+  - Author: Grendelkhan
+  - Source: https://commons.wikimedia.org/wiki/File:Corvus_corone_orientalis_perching_on_a_railing_in_Kyoto.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/crow-6.webp** — File:Nebelkrähe Corvus cornix, Belvedere, Wien.jpg
+  - Author: Isiwal
+  - Source: https://commons.wikimedia.org/wiki/File:Nebelkr%C3%A4he_Corvus_cornix,_Belvedere,_Wien.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/crow-8.webp** — File:Corvus corone, Paris 2016.jpg
+  - Author: Sputniktilt
+  - Source: https://commons.wikimedia.org/wiki/File:Corvus_corone,_Paris_2016.jpg
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/deer-1.webp** — File:014 Wild Red Deer Switzerland Photo by Giles Laurent.jpg
   - Author: Giles Laurent
@@ -2163,6 +2642,14 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Charles J. Sharp
   - Source: https://commons.wikimedia.org/wiki/File:Rock_dove_(Columba_livia).jpg
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/dove-8.webp** — File:Feral pigeon (Columba livia domestica), 2017-05-27.jpg
+  - Author: Lewis Hulbert
+  - Source: https://commons.wikimedia.org/wiki/File:Feral_pigeon_(Columba_livia_domestica),_2017-05-27.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/dove-9.webp** — File:Feral pigeon, IIT Mani, HP, India (Columba livia) D35 5456 01.jpg
+  - Author: ADARSHluck
+  - Source: https://commons.wikimedia.org/wiki/File:Feral_pigeon,_IIT_Mani,_HP,_India_(Columba_livia)_D35_5456_01.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/duck-2.webp** — File:Mallard duck (Anas platyrhynchos) male.jpg
   - Author: Charles J. Sharp
   - Source: https://commons.wikimedia.org/wiki/File:Mallard_duck_(Anas_platyrhynchos)_male.jpg
@@ -2222,6 +2709,14 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/fox-4.webp** — File:Red fox (Vulpes vulpes crucigera) Skalnate Pleso 2.jpg
   - Author: Charles J. Sharp
   - Source: https://commons.wikimedia.org/wiki/File:Red_fox_(Vulpes_vulpes_crucigera)_Skalnate_Pleso_2.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/frog-10.webp** — File:Rana temporaria at Muhalnitsa, Botevgrad 03.jpg
+  - Author: Dimitǎr Boevski
+  - Source: https://commons.wikimedia.org/wiki/File:Rana_temporaria_at_Muhalnitsa,_Botevgrad_03.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/frog-5.webp** — File:Rana temporaria Val Zebrù 02.jpg
+  - Author: Syrio
+  - Source: https://commons.wikimedia.org/wiki/File:Rana_temporaria_Val_Zebr%C3%B9_02.jpg
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/giraffe-1.webp** — File:Three giraffes 01.jpg
   - Author: Byrdyak
@@ -2327,6 +2822,22 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Tisha Mukherjee
   - Source: https://commons.wikimedia.org/wiki/File:Common_Hoopoe_in_Baruipur_November_2025_by_Tisha_Mukherjee_02.jpg
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/hoopoe-4.webp** — File:Upupa epops in Central Mongolia 02.jpg
+  - Author: Alexandr frolov
+  - Source: https://commons.wikimedia.org/wiki/File:Upupa_epops_in_Central_Mongolia_02.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/hoopoe-5.webp** — File:Upupa epops, Sand Bath.jpg
+  - Author: מינוזיג
+  - Source: https://commons.wikimedia.org/wiki/File:Upupa_epops,_Sand_Bath.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/hoopoe-8.webp** — File:মোহনচূড়া (Upupa epops), Howrah WB India. 02.jpg
+  - Author: Wildmanabhijit
+  - Source: https://commons.wikimedia.org/wiki/File:%E0%A6%AE%E0%A7%8B%E0%A6%B9%E0%A6%A8%E0%A6%9A%E0%A7%82%E0%A6%A1%E0%A6%BC%E0%A6%BE_(Upupa_epops),_Howrah_WB_India._02.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/hoopoe-9.webp** — File:Common Hoopoe Upupa epops in Maharashtra.jpg
+  - Author: Phadke09
+  - Source: https://commons.wikimedia.org/wiki/File:Common_Hoopoe_Upupa_epops_in_Maharashtra.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/horse-10.webp** — File:Equus ferus caballus - Horse.jpg
   - Author: Bramans
   - Source: https://commons.wikimedia.org/wiki/File:Equus_ferus_caballus_-_Horse.jpg
@@ -2394,6 +2905,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/jaguar-9.webp** — File:Mi jungla Jaguar (Panthera onca).jpg
   - Author: MauMirror
   - Source: https://commons.wikimedia.org/wiki/File:Mi_jungla_Jaguar_(Panthera_onca).jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/jellyfish-6.webp** — File:Aurelia Aurita.JPG
+  - Author: Gip3798
+  - Source: https://commons.wikimedia.org/wiki/File:Aurelia_Aurita.JPG
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/kangaroo-1.webp** — File:Forester kangaroo (Macropus giganteus tasmaniensis) juvenile hopping Esk Valley.jpg
   - Author: Charles J. Sharp
@@ -2503,6 +3018,14 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Thomas Fuhrmann
   - Source: https://commons.wikimedia.org/wiki/File:Serengeti_National_Park_08_-_lion_-_Panthera_leo.jpg
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/lizard-8.webp** — File:Самка Прыткой ящерицы (Lacerta agilis).jpg
+  - Author: Артём Полоз
+  - Source: https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BC%D0%BA%D0%B0_%D0%9F%D1%80%D1%8B%D1%82%D0%BA%D0%BE%D0%B9_%D1%8F%D1%89%D0%B5%D1%80%D0%B8%D1%86%D1%8B_(Lacerta_agilis).jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/lizard-9.webp** — File:Lézard des souches (Lacerta agilis).jpg
+  - Author: Gzen92
+  - Source: https://commons.wikimedia.org/wiki/File:L%C3%A9zard_des_souches_(Lacerta_agilis).jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/llama-10.webp** — File:Lama glama 003.JPG
   - Author: لا روسا
   - Source: https://commons.wikimedia.org/wiki/File:Lama_glama_003.JPG
@@ -2526,6 +3049,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/llama-8.webp** — File:Lama glama (Llama).jpg
   - Author: Bramans
   - Source: https://commons.wikimedia.org/wiki/File:Lama_glama_(Llama).jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/lobster-7.webp** — File:Blue lobster (Homarus gammarus) in blue.jpg
+  - Author: Albarubescens
+  - Source: https://commons.wikimedia.org/wiki/File:Blue_lobster_(Homarus_gammarus)_in_blue.jpg
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/meerkat-1.webp** — File:Meerkat (Suricata suricatta).jpg
   - Author: Hans Hillewaert
@@ -2586,6 +3113,14 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/mosquito-2.webp** — File:Culex pipiens pallens (famale) by Japanese.jpg
   - Author: 根川大橋
   - Source: https://commons.wikimedia.org/wiki/File:Culex_pipiens_pallens_(famale)_by_Japanese.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/mosquito-4.webp** — File:Culex pipiens.jpg
+  - Author: Jedesto
+  - Source: https://commons.wikimedia.org/wiki/File:Culex_pipiens.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/mosquito-6.webp** — File:Culex pipiens 02.JPG
+  - Author: AfroBrazilian
+  - Source: https://commons.wikimedia.org/wiki/File:Culex_pipiens_02.JPG
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/mouse-3.webp** — File:Домовая мышь (Mus musculus), Москва.jpg
   - Author: Dion Art
@@ -2835,9 +3370,17 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Godot13
   - Source: https://commons.wikimedia.org/wiki/File:NOR-2016-Svalbard-Sju%C3%B8yane-Phipps%C3%B8ya-Polar_bear_(Ursus_maritimus)_20.jpg
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/pufferfish-10.webp** — File:Arothron stellatus 332872532.jpg
+  - Author: portioid
+  - Source: https://commons.wikimedia.org/wiki/File:Arothron_stellatus_332872532.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/pufferfish-3.webp** — File:Pez globo (Arothron diadematus), mar Rojo, Egipto, 2023-04-17, DD 19.jpg
   - Author: Diego Delso
   - Source: https://commons.wikimedia.org/wiki/File:Pez_globo_(Arothron_diadematus),_mar_Rojo,_Egipto,_2023-04-17,_DD_19.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/pufferfish-8.webp** — File:Tetraodontidae Arothron meleagris 1.jpg
+  - Author: NasserHalaweh
+  - Source: https://commons.wikimedia.org/wiki/File:Tetraodontidae_Arothron_meleagris_1.jpg
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/rabbit-1.webp** — File:Rabbit (Oryctolagus cuniculus) Aston Upthorpe.jpg
   - Author: Charles J. Sharp
@@ -2887,6 +3430,18 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Zeynel Cebeci
   - Source: https://commons.wikimedia.org/wiki/File:Rattus_norvegicus_-_Brown_rat_02.jpg
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/rat-4.webp** — File:Brown Rat (Rattus norvegicus).jpg
+  - Author: Dunpharlain
+  - Source: https://commons.wikimedia.org/wiki/File:Brown_Rat_(Rattus_norvegicus).jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/rat-5.webp** — File:Brown rat (Rattus norvegicus) Drenthe.jpg
+  - Author: Charles J. Sharp
+  - Source: https://commons.wikimedia.org/wiki/File:Brown_rat_(Rattus_norvegicus)_Drenthe.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/rat-9.webp** — File:Brunrotte (Rattus norvegicus).jpg
+  - Author: Peulle
+  - Source: https://commons.wikimedia.org/wiki/File:Brunrotte_(Rattus_norvegicus).jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/rhino-10.webp** — File:Square-lipped rhinoceros (Ceratotherium simum).jpg
   - Author: Mira Meijer Burgers' Zoo
   - Source: https://commons.wikimedia.org/wiki/File:Square-lipped_rhinoceros_(Ceratotherium_simum).jpg
@@ -2931,9 +3486,33 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Charles J. Sharp
   - Source: https://commons.wikimedia.org/wiki/File:Red_junglefowl_(Gallus_gallus)_Rarotonga.jpg
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/scorpion-4.webp** — File:Androctonus amoreuxi, Israel 2.jpg
+  - Author: מינוזיג - MinoZig
+  - Source: https://commons.wikimedia.org/wiki/File:Androctonus_amoreuxi,_Israel_2.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/seagull-4.webp** — File:Head of European herring gull (Larus argentatus), Dorset, England.jpg
+  - Author: Aidan Gribble
+  - Source: https://commons.wikimedia.org/wiki/File:Head_of_European_herring_gull_(Larus_argentatus),_Dorset,_England.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/seagull-7.webp** — File:Larus argentatus walking on the sidewalk in Dieppe France.jpg
+  - Author: Basile Morin
+  - Source: https://commons.wikimedia.org/wiki/File:Larus_argentatus_walking_on_the_sidewalk_in_Dieppe_France.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/seahorse-2.webp** — File:Hippocampus guttulatus Bay of Biscay.jpg
   - Author: florian_guyader
   - Source: https://commons.wikimedia.org/wiki/File:Hippocampus_guttulatus_Bay_of_Biscay.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/seahorse-5.webp** — File:Hippocampus guttulatus.101 - Aquarium Finisterrae.jpg
+  - Author: Fernando Losada Rodríguez
+  - Source: https://commons.wikimedia.org/wiki/File:Hippocampus_guttulatus.101_-_Aquarium_Finisterrae.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/seahorse-6.webp** — File:Hippocampus hippocampus (cropped).jpg
+  - Author: Hans Hillewaert
+  - Source: https://commons.wikimedia.org/wiki/File:Hippocampus_hippocampus_(cropped).jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/seahorse-9.webp** — File:Hal - Hippocampus kuda - 6.jpg
+  - Author: Emőke Dénes
+  - Source: https://commons.wikimedia.org/wiki/File:Hal_-_Hippocampus_kuda_-_6.jpg
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/seal-10.webp** — File:Phoca vitulina in Ouwehands Dierenpark 02.jpg
   - Author: FakirNL
@@ -2979,6 +3558,14 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Cisamarc
   - Source: https://commons.wikimedia.org/wiki/File:Palaemon_elegans,_costa_brava_2.jpg
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/shrimp-6.webp** — File:Camarón de charco (Palaemon elegans), Anchor Bay, Malta, Malta, 2021-08-24, DD 02.jpg
+  - Author: Diego Delso
+  - Source: https://commons.wikimedia.org/wiki/File:Camar%C3%B3n_de_charco_(Palaemon_elegans),_Anchor_Bay,_Malta,_Malta,_2021-08-24,_DD_02.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/shrimp-7.webp** — File:Rockpool Prawn (Palaemon elegans) - Oslo, Norway 2020-08-12.jpg
+  - Author: Ryan Hodnett
+  - Source: https://commons.wikimedia.org/wiki/File:Rockpool_Prawn_(Palaemon_elegans)_-_Oslo,_Norway_2020-08-12.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/skunk-3.webp** — File:Striped Skunk (Mephitis mephitis) DSC 0030 cropped.jpg
   - Author: Remove "cropped" from file name and see original file
   - Source: https://commons.wikimedia.org/wiki/File:Striped_Skunk_(Mephitis_mephitis)_DSC_0030_cropped.jpg
@@ -2998,6 +3585,18 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/sloth-1.webp** — File:Brown-throated sloth (Bradypus variegatus) female.jpg
   - Author: Charles J. Sharp
   - Source: https://commons.wikimedia.org/wiki/File:Brown-throated_sloth_(Bradypus_variegatus)_female.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/snail-5.webp** — File:Helix pomatia (Dourbes).jpg
+  - Author: Hans Hillewaert
+  - Source: https://commons.wikimedia.org/wiki/File:Helix_pomatia_(Dourbes).jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/snail-6.webp** — File:Helix pomatia Piazzo 01.jpg
+  - Author: Syrio
+  - Source: https://commons.wikimedia.org/wiki/File:Helix_pomatia_Piazzo_01.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/snail-9.webp** — File:Helix pomatia in Aveyron (1).jpg
+  - Author: Krzysztof Golik
+  - Source: https://commons.wikimedia.org/wiki/File:Helix_pomatia_in_Aveyron_(1).jpg
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/snake-10.webp** — File:Malé Raškovce grass snake (ringed snake, natrix natrix) 01 (April 2014).jpg
   - Author: ZemplinTemplar
@@ -3019,13 +3618,49 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Krigore
   - Source: https://commons.wikimedia.org/wiki/File:House_Sparrow_%E2%80%93_wr%C3%B3bel_zwyczajny_%E2%80%93_Passer_domesticus.jpg
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/sparrow-4.webp** — File:Passer domesticus (female), Geneve, Switzerland.jpg
+  - Author: Terragio67
+  - Source: https://commons.wikimedia.org/wiki/File:Passer_domesticus_(female),_Geneve,_Switzerland.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/sparrow-7.webp** — File:Passer domesticus - House sparrow 01.jpg
+  - Author: Zeynel Cebeci
+  - Source: https://commons.wikimedia.org/wiki/File:Passer_domesticus_-_House_sparrow_01.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/sparrow-8.webp** — File:House sparrow (Passer domesticus) male 2.jpg
+  - Author: Charles J. Sharp
+  - Source: https://commons.wikimedia.org/wiki/File:House_sparrow_(Passer_domesticus)_male_2.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/sparrow-9.webp** — File:House Sparrow (Passer domesticus), Wildwood by the Lake, Morpeth, Ontario, 2025-07-06.jpg
+  - Author: Crisco 1492
+  - Source: https://commons.wikimedia.org/wiki/File:House_Sparrow_(Passer_domesticus),_Wildwood_by_the_Lake,_Morpeth,_Ontario,_2025-07-06.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/spider-2.webp** — File:Araneus diadematus - Keila.jpg
   - Author: Ivar Leidus
   - Source: https://commons.wikimedia.org/wiki/File:Araneus_diadematus_-_Keila.jpg
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/spider-7.webp** — File:Araneus diadematus female-1230-2.jpg
+  - Author: Isiwal
+  - Source: https://commons.wikimedia.org/wiki/File:Araneus_diadematus_female-1230-2.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/spider-8.webp** — File:Araneus diadematus 147452460.jpg
+  - Author: Michel Langeveld
+  - Source: https://commons.wikimedia.org/wiki/File:Araneus_diadematus_147452460.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/spider-9.webp** — File:Araneus diadematus 105408973.jpg
+  - Author: Valentin Hamon
+  - Source: https://commons.wikimedia.org/wiki/File:Araneus_diadematus_105408973.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/squid-1.webp** — File:Loligo vulgaris.jpg
   - Author: Hans Hillewaert
   - Source: https://commons.wikimedia.org/wiki/File:Loligo_vulgaris.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/squid-7.webp** — File:Calamar de arrecifes (Sepioteuthis lessoniana), Nosy Iranja, Madagascar, 2025-09-17, DD 90.jpg
+  - Author: Diego Delso
+  - Source: https://commons.wikimedia.org/wiki/File:Calamar_de_arrecifes_(Sepioteuthis_lessoniana),_Nosy_Iranja,_Madagascar,_2025-09-17,_DD_90.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/squid-8.webp** — File:Sepioteuthis lessoniana Kamo2.jpg
+  - Author: Totti
+  - Source: https://commons.wikimedia.org/wiki/File:Sepioteuthis_lessoniana_Kamo2.jpg
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/squirrel-2.webp** — File:Grey squirrel (Sciurus carolinensis) 02.jpg
   - Author: Charles J. Sharp
@@ -3054,6 +3689,22 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/swan-2.webp** — File:Mute swan cygnet pontoon in Prospect Park (80364).jpg
   - Author: Rhododendrites
   - Source: https://commons.wikimedia.org/wiki/File:Mute_swan_cygnet_pontoon_in_Prospect_Park_(80364).jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/swan-4.webp** — File:Mute swan (Cygnus olor) head.jpg
+  - Author: Charles J. Sharp
+  - Source: https://commons.wikimedia.org/wiki/File:Mute_swan_(Cygnus_olor)_head.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/swan-6.webp** — File:Cygne tuberculé juvénile (Cygnus olor) - tête (1).jpg
+  - Author: Gzen92
+  - Source: https://commons.wikimedia.org/wiki/File:Cygne_tubercul%C3%A9_juv%C3%A9nile_(Cygnus_olor)_-_t%C3%AAte_(1).jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/swan-8.webp** — File:Cygnus olor in Lausanne.jpg
+  - Author: AnonymousGuyFawkes
+  - Source: https://commons.wikimedia.org/wiki/File:Cygnus_olor_in_Lausanne.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/swan-9.webp** — File:Cygnus olor - March 1st 2026 - 06.jpg
+  - Author: NorbertNagel
+  - Source: https://commons.wikimedia.org/wiki/File:Cygnus_olor_-_March_1st_2026_-_06.jpg
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/tiger-3.webp** — File:Bengal tiger (Panthera tigris tigris) female 3.jpg
   - Author: Charles J. Sharp
@@ -3179,6 +3830,18 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: 0x010C
   - Source: https://commons.wikimedia.org/wiki/File:2016-11_zoo_sauvage_de_Saint-F%C3%A9licien_-_Canis_lupus_lupus.jpg
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/woodpecker-4.webp** — File:Dendrocopos major juv Vrhnika.jpg
+  - Author: Yerpo
+  - Source: https://commons.wikimedia.org/wiki/File:Dendrocopos_major_juv_Vrhnika.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/woodpecker-5.webp** — File:Great spotted woodpecker (Dendrocopos major) male Drenthe.jpg
+  - Author: Charles J. Sharp
+  - Source: https://commons.wikimedia.org/wiki/File:Great_spotted_woodpecker_(Dendrocopos_major)_male_Drenthe.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/woodpecker-6.webp** — File:Dendrocopos major Great Spotted Woodpecker juvenile, in Kõrvemaa, Estonia 1.jpg
+  - Author: Sillerkiil
+  - Source: https://commons.wikimedia.org/wiki/File:Dendrocopos_major_Great_Spotted_Woodpecker_juvenile,_in_K%C3%B5rvemaa,_Estonia_1.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/yak-1.webp** — File:Yak, (Bos grunniens), D35 7598 01.jpg
   - Author: ADARSHluck
   - Source: https://commons.wikimedia.org/wiki/File:Yak,_(Bos_grunniens),_D35_7598_01.jpg
@@ -3229,6 +3892,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **audio/sounds/elephant.ogg** — File:Elephant voice - trumpeting.ogg
   - Author: தகவலுழவன்
   - Licence: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+- **images/photos/bat-7.webp** — File:Dwergvleermuis (Pipistrellus pipistrellus), Bestanddeelnr 193-0002.jpg
+  - Author: Nationaal Archief
+  - Source: https://commons.wikimedia.org/wiki/File:Dwergvleermuis_(Pipistrellus_pipistrellus),_Bestanddeelnr_193-0002.jpg
+  - Licence: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
 - **images/photos/bear-4.webp** — File:Animals in Kaliningrad Zoo - Ursus arctos - 2024-06-13 - p11.jpg
   - Author: Александр Сигачёв
   - Source: https://commons.wikimedia.org/wiki/File:Animals_in_Kaliningrad_Zoo_-_Ursus_arctos_-_2024-06-13_-_p11.jpg
@@ -3236,6 +3903,14 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/beaver-4.webp** — File:Biber (Castor fiber) in Heidelberg 1.jpg
   - Author: Sciencia58
   - Source: https://commons.wikimedia.org/wiki/File:Biber_(Castor_fiber)_in_Heidelberg_1.jpg
+  - Licence: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+- **images/photos/beetle-3.webp** — File:Lucanus cervus 213124277.jpg
+  - Author: Óscar Sampedro
+  - Source: https://commons.wikimedia.org/wiki/File:Lucanus_cervus_213124277.jpg
+  - Licence: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+- **images/photos/beetle-4.webp** — File:Lucanus cervus 213848228.jpg
+  - Author: Federico Del Barba
+  - Source: https://commons.wikimedia.org/wiki/File:Lucanus_cervus_213848228.jpg
   - Licence: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
 - **images/photos/camel-4.webp** — File:Camelus bactrianus in Korkeasaari.jpg
   - Author: Ypsilon from Finland
@@ -3257,9 +3932,25 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Hobbyfotowiki
   - Source: https://commons.wikimedia.org/wiki/File:Cheetah_(Acinonyx_jubatus),_Maasai_Mara.jpg
   - Licence: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+- **images/photos/clownfish-4.webp** — File:Amphiprion ocellaris 471380391.jpg
+  - Author: Justin Philbois
+  - Source: https://commons.wikimedia.org/wiki/File:Amphiprion_ocellaris_471380391.jpg
+  - Licence: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+- **images/photos/clownfish-5.webp** — File:Amphiprion ocellaris 397808915.jpg
+  - Author: wingwatcher48
+  - Source: https://commons.wikimedia.org/wiki/File:Amphiprion_ocellaris_397808915.jpg
+  - Licence: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+- **images/photos/clownfish-6.webp** — File:Amphiprion ocellaris 354353054.jpg
+  - Author: Zoltán Stekkelpak
+  - Source: https://commons.wikimedia.org/wiki/File:Amphiprion_ocellaris_354353054.jpg
+  - Licence: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
 - **images/photos/coral-1.webp** — File:Acropora palmata 02 Pickles Reef 20230713.jpg
   - Author: Jstuby
   - Source: https://commons.wikimedia.org/wiki/File:Acropora_palmata_02_Pickles_Reef_20230713.jpg
+  - Licence: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+- **images/photos/coral-5.webp** — File:Acropora millepora 336085575.jpg
+  - Author: Jean-Paul Boerekamps
+  - Source: https://commons.wikimedia.org/wiki/File:Acropora_millepora_336085575.jpg
   - Licence: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
 - **images/photos/cow-1.webp** — File:Countryside Cow (Unsplash).jpg
   - Author: Biel Morro bielmb
@@ -3333,6 +4024,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Hobbyfotowiki
   - Source: https://commons.wikimedia.org/wiki/File:Greater_flamingo_(Phoenicopterus_roseus),_juvenile,_in_flight.jpg
   - Licence: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+- **images/photos/fly-4.webp** — File:Calliphora vicina 106419859.jpg
+  - Author: elishr
+  - Source: https://commons.wikimedia.org/wiki/File:Calliphora_vicina_106419859.jpg
+  - Licence: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
 - **images/photos/giraffe-6.webp** — File:Giraffa giraffa giraffa 340652681.jpg
   - Author: Erwin Sieben
   - Source: https://commons.wikimedia.org/wiki/File:Giraffa_giraffa_giraffa_340652681.jpg
@@ -3372,6 +4067,14 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/ladybug-1.webp** — File:Ladybug in our yard.jpg
   - Author: VladimirWorkspace
   - Source: https://commons.wikimedia.org/wiki/File:Ladybug_in_our_yard.jpg
+  - Licence: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+- **images/photos/ladybug-4.webp** — File:Coccinella septempunctata 108856886.jpg
+  - Author: Andrey Korobkov
+  - Source: https://commons.wikimedia.org/wiki/File:Coccinella_septempunctata_108856886.jpg
+  - Licence: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+- **images/photos/lizard-4.webp** — File:Sand lizard (Lacerta agilis) female head macro.jpg
+  - Author: Borealex
+  - Source: https://commons.wikimedia.org/wiki/File:Sand_lizard_(Lacerta_agilis)_female_head_macro.jpg
   - Licence: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
 - **images/photos/monkey-6.webp** — File:Macaca leonina 346502480.jpg
   - Author: sh prangon
@@ -3425,6 +4128,18 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Johan Spaedtke
   - Source: https://commons.wikimedia.org/wiki/File:Sus_scrofa_domesticus,_miniature_pig,_juvenile.jpg
   - Licence: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+- **images/photos/pufferfish-4.webp** — File:Arothron meleagris 449742970.jpg
+  - Author: Chris Spain
+  - Source: https://commons.wikimedia.org/wiki/File:Arothron_meleagris_449742970.jpg
+  - Licence: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+- **images/photos/pufferfish-5.webp** — File:Arothron immaculatus Amami2.jpg
+  - Author: Totti
+  - Source: https://commons.wikimedia.org/wiki/File:Arothron_immaculatus_Amami2.jpg
+  - Licence: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+- **images/photos/pufferfish-6.webp** — File:Arothron stellatus 459622970.jpg
+  - Author: Justin Philbois
+  - Source: https://commons.wikimedia.org/wiki/File:Arothron_stellatus_459622970.jpg
+  - Licence: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
 - **images/photos/rabbit-4.webp** — File:Oryctolagus cuniculus (European rabbit), Valkenburg, the Netherlands.jpg
   - Author: Bj.schoenmakers
   - Source: https://commons.wikimedia.org/wiki/File:Oryctolagus_cuniculus_(European_rabbit),_Valkenburg,_the_Netherlands.jpg
@@ -3457,9 +4172,29 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Hobbyfotowiki
   - Source: https://commons.wikimedia.org/wiki/File:House_sparrow_(Passer_domesticus),_Amrum.jpg
   - Licence: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+- **images/photos/spider-3.webp** — File:Araneus diadematus 103912078.jpg
+  - Author: adrozdowicz
+  - Source: https://commons.wikimedia.org/wiki/File:Araneus_diadematus_103912078.jpg
+  - Licence: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+- **images/photos/spider-4.webp** — File:Argiope bruennichi 147324997.jpg
+  - Author: Danijel Ostović
+  - Source: https://commons.wikimedia.org/wiki/File:Argiope_bruennichi_147324997.jpg
+  - Licence: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+- **images/photos/spider-5.webp** — File:Argiope bruennichi 146630691.jpg
+  - Author: Peter Gabler
+  - Source: https://commons.wikimedia.org/wiki/File:Argiope_bruennichi_146630691.jpg
+  - Licence: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+- **images/photos/squid-4.webp** — File:Bigfin reef squid (Sepioteuthis lessoniana) (32199935062) R0.jpg
+  - Author: https://www.flickr.com/people/125265709@N08 Rickard Zerpe
+  - Source: https://commons.wikimedia.org/wiki/File:Bigfin_reef_squid_(Sepioteuthis_lessoniana)_(32199935062)_R0.jpg
+  - Licence: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
 - **images/photos/squirrel-4.webp** — File:Sciurus vulgaris 183919328.jpg
   - Author: Murielle Desrois
   - Source: https://commons.wikimedia.org/wiki/File:Sciurus_vulgaris_183919328.jpg
+  - Licence: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+- **images/photos/swan-5.webp** — File:Mute swan (Cygnus olor), adult with chick.jpg
+  - Author: Hobbyfotowiki
+  - Source: https://commons.wikimedia.org/wiki/File:Mute_swan_(Cygnus_olor),_adult_with_chick.jpg
   - Licence: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
 - **images/photos/tiger-1.webp** — File:Siberian Tiger (38730837105).jpg
   - Author: Mathias Appel
@@ -3476,6 +4211,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/turkey-2.webp** — File:Meleagris gallopavo - November 2024 - Sarah Stierch 02.jpg
   - Author: Missvain
   - Source: https://commons.wikimedia.org/wiki/File:Meleagris_gallopavo_-_November_2024_-_Sarah_Stierch_02.jpg
+  - Licence: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+- **images/photos/turtle-10.webp** — File:Chelonia mydas 183369043.jpg
+  - Author: Marius Burger
+  - Source: https://commons.wikimedia.org/wiki/File:Chelonia_mydas_183369043.jpg
   - Licence: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
 - **images/photos/turtle-4.webp** — File:Chelonia mydas 175714494.jpg
   - Author: Anne Laudisoit
@@ -3786,6 +4525,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **audio/sounds/sheep.ogg** — File:Sheep bleating.ogg
   - Author: earthcalling
   - Licence: Public domain
+- **images/photos/bat-6.webp** — File:Baby Little Brown Myotis (Myotis lucifugus) - Yellowstone National Park - Waag.jpg
+  - Author: Austin Waag
+  - Source: https://commons.wikimedia.org/wiki/File:Baby_Little_Brown_Myotis_(Myotis_lucifugus)_-_Yellowstone_National_Park_-_Waag.jpg
+  - Licence: Public domain
 - **images/photos/beetle-1.webp** — File:Lucanus cervus male 2008 G1.jpg
   - Author: George Chernilevsky
   - Source: https://commons.wikimedia.org/wiki/File:Lucanus_cervus_male_2008_G1.jpg
@@ -3797,6 +4540,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/cat-3.webp** — File:Domestic cat 2011 G02.jpg
   - Author: George Chernilevsky
   - Source: https://commons.wikimedia.org/wiki/File:Domestic_cat_2011_G02.jpg
+  - Licence: Public domain
+- **images/photos/caterpillar-5.webp** — File:Velvetbean caterpillar, side 2014-06-04-19.10.53 ZS PMax (15319617473).jpg
+  - Author: USGS Bee Inventory and Monitoring Lab from Beltsville, Maryland, USA
+  - Source: https://commons.wikimedia.org/wiki/File:Velvetbean_caterpillar,_side_2014-06-04-19.10.53_ZS_PMax_(15319617473).jpg
   - Licence: Public domain
 - **images/photos/coral-3.webp** — File:Acropora pulchra.jpg
   - Author: Albert Kok at Dutch Wikipedia ( Original text: Albert Kok )
@@ -3853,6 +4600,14 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/horse-4.webp** — File:Horses on field equus ferus caballus.jpg
   - Author: Marius Iordache
   - Source: https://commons.wikimedia.org/wiki/File:Horses_on_field_equus_ferus_caballus.jpg
+  - Licence: Public domain
+- **images/photos/lizard-5.webp** — File:Lacerta agilis male 2011 G2.jpg
+  - Author: George Chernilevsky
+  - Source: https://commons.wikimedia.org/wiki/File:Lacerta_agilis_male_2011_G2.jpg
+  - Licence: Public domain
+- **images/photos/lizard-6.webp** — File:Lacerta agilis (Vatekov, 2001-07-07).jpg
+  - Author: Tlusťa
+  - Source: https://commons.wikimedia.org/wiki/File:Lacerta_agilis_(Vatekov,_2001-07-07).jpg
   - Licence: Public domain
 - **images/photos/monkey-1.webp** — File:Macaca nigra self-portrait (rotated and cropped).jpg
   - Author: Self-portrait by the depicted Macaca nigra female; rotated and cropped by David Slater. See article .
