@@ -441,6 +441,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: gailhampshire from Cradley, Malvern, U.K
   - Source: https://commons.wikimedia.org/wiki/File:Greater_Flamingos._Phoenicopterus_ruber_-_Flickr_-_gailhampshire.jpg
   - Licence: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+- **images/photos/fly-8.webp** — File:Blow Fly - Calliphora vicina, Woodbridge, Virginia.jpg
+  - Author: Judy Gallagher
+  - Source: https://commons.wikimedia.org/wiki/File:Blow_Fly_-_Calliphora_vicina,_Woodbridge,_Virginia.jpg
+  - Licence: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
 - **images/photos/hippo-3.webp** — File:Hippopotamus amphibius Whipsnade Zoo.jpg
   - Author: William Warby
   - Source: https://commons.wikimedia.org/wiki/File:Hippopotamus_amphibius_Whipsnade_Zoo.jpg
@@ -456,6 +460,14 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/lion-3.webp** — File:Lion male with scanty mane at Samburu NR 2.jpg
   - Author: Jesse Hull
   - Source: https://commons.wikimedia.org/wiki/File:Lion_male_with_scanty_mane_at_Samburu_NR_2.jpg
+  - Licence: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+- **images/photos/lobster-10.webp** — File:American lobster, Homarus americanus in Newfoundland, Canada (21173888662).jpg
+  - Author: Derek Keats from Johannesburg, South Africa
+  - Source: https://commons.wikimedia.org/wiki/File:American_lobster,_Homarus_americanus_in_Newfoundland,_Canada_(21173888662).jpg
+  - Licence: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+- **images/photos/mosquito-10.webp** — File:Diptera - Mosquito - Culex cf pipiens (3470380619).jpg
+  - Author: Mick Talbot from Lincoln (U.K.), England
+  - Source: https://commons.wikimedia.org/wiki/File:Diptera_-_Mosquito_-_Culex_cf_pipiens_(3470380619).jpg
   - Licence: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
 - **images/photos/mosquito-3.webp** — File:Culex pipiens complex sp. (29905326767).jpg
   - Author: Donald Hobern from Copenhagen, Denmark
@@ -585,6 +597,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Smithsonian Environmental Research Center
   - Source: https://commons.wikimedia.org/wiki/File:Lumbricus_rubellus_Nov_17,_2009_(13609081533).jpg
   - Licence: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+- **images/photos/worm-7.webp** — File:20060131 earthworm hits dirt.jpg
+  - Author: s shepherd schizoform on flickr
+  - Source: https://commons.wikimedia.org/wiki/File:20060131_earthworm_hits_dirt.jpg
+  - Licence: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
 
 ## CC BY 2.5
 
@@ -603,14 +619,6 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: TheVeoMammoth11
   - Source: https://freesound.org/people/TheVeoMammoth11/sounds/492654/
   - Licence: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
-- **audio/sounds/leopard.ogg** — Leopard's Cough Isolated.wav
-  - Author: drobiumdesign
-  - Source: https://freesound.org/people/drobiumdesign/sounds/346402/
-  - Licence: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
-- **audio/sounds/mosquito.ogg** — OWI - Mosquito Buzzing sound effect
-  - Author: CrusaderNella
-  - Source: https://freesound.org/people/CrusaderNella/sounds/592677/
-  - Licence: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
 - **images/photos/beetle-2.webp** — File:Carabus auratus 1 (US).jpg
   - Author: URSchmidt
   - Source: https://commons.wikimedia.org/wiki/File:Carabus_auratus_1_(US).jpg
@@ -619,9 +627,17 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Michael Gäbler
   - Source: https://commons.wikimedia.org/wiki/File:Bison_bonasus_(Linnaeus_1758).jpg
   - Licence: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)
+- **images/photos/boar-10.webp** — File:Wildschwein Sus scrofa.jpg
+  - Author: Rizzo
+  - Source: https://commons.wikimedia.org/wiki/File:Wildschwein_Sus_scrofa.jpg
+  - Licence: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)
 - **images/photos/boar-7.webp** — File:Wildschwein Sus scrofa 2.jpg
   - Author: Holger Krisp
   - Source: https://commons.wikimedia.org/wiki/File:Wildschwein_Sus_scrofa_2.jpg
+  - Licence: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)
+- **images/photos/boar-9.webp** — File:Wildschwein Sus scrofa 1.jpg
+  - Author: Holger Krisp
+  - Source: https://commons.wikimedia.org/wiki/File:Wildschwein_Sus_scrofa_1.jpg
   - Licence: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)
 - **images/photos/butterfly-8.webp** — File:Papilio Machaon JPG1a.jpg
   - Author: Jean-Pol GRANDMONT
@@ -666,6 +682,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/frog-2.webp** — File:Rana temporaria in nature park Trhoň in 2014 (2).jpg
   - Author: Chmee2
   - Source: https://commons.wikimedia.org/wiki/File:Rana_temporaria_in_nature_park_Trho%C5%88_in_2014_(2).jpg
+  - Licence: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)
+- **images/photos/jellyfish-10.webp** — File:Spiegeleiqualle Cotylorhiza tuberculata 1.jpg
+  - Author: Holger Krisp
+  - Source: https://commons.wikimedia.org/wiki/File:Spiegeleiqualle_Cotylorhiza_tuberculata_1.jpg
   - Licence: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)
 - **images/photos/kangaroo-9.webp** — File:Helvella macropus Grauer Langfüssler.jpg
   - Author: Holger Krisp
@@ -718,17 +738,33 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 
 ## CC BY 4.0
 
-- **audio/sounds/monkey.ogg** — File:Mantled Howler Monkey (Alouatta palliata) (W ALOUATTA PALLIATA R1 C2).ogg
-  - Author: Unknown
-  - Source: https://commons.wikimedia.org/wiki/File:Mantled_Howler_Monkey_(Alouatta_palliata)_(W_ALOUATTA_PALLIATA_R1_C2).ogg
-  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
-- **audio/sounds/owl.ogg** — Owl Howling
-  - Author: Rico_Casazza
-  - Source: https://freesound.org/people/Rico_Casazza/sounds/653202/
+- **audio/sounds/deer.ogg** — 201009.deer.roar.02.wav
+  - Author: dobroide
+  - Source: https://freesound.org/people/dobroide/sounds/104581/
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- **audio/sounds/hamster.ogg** — Hamster_ranting_001.wav
+  - Author: Martina_Leitschuh
+  - Source: https://freesound.org/people/Martina_Leitschuh/sounds/582938/
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- **audio/sounds/mosquito.ogg** — 20100606.mosquito.wav
+  - Author: dobroide
+  - Source: https://freesound.org/people/dobroide/sounds/98648/
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- **audio/sounds/otter.ogg** — Otters Squeaking.wav
+  - Author: Motion_S
+  - Source: https://freesound.org/people/Motion_S/sounds/221761/
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- **audio/sounds/whale.ogg** — Underwater recording of Humpback whales and their calves
+  - Author: alanmcki
+  - Source: https://freesound.org/people/alanmcki/sounds/399609/
   - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 - **images/photos/alpaca-10.webp** — File:20180415 Vicugna pacos 01.jpg
   - Author: Flocci Nivis
   - Source: https://commons.wikimedia.org/wiki/File:20180415_Vicugna_pacos_01.jpg
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- **images/photos/ant-8.webp** — File:Camponotus ligniperda 266519667.jpg
+  - Author: Georg Haberfellner
+  - Source: https://commons.wikimedia.org/wiki/File:Camponotus_ligniperda_266519667.jpg
   - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
 - **images/photos/bat-4.webp** — File:Pipistrellus pygmaeus on hand.jpg
   - Author: Krzysztof1243
@@ -777,6 +813,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/crab-7.webp** — File:Carcinus maenas 265985941.jpg
   - Author: Josh Boe
   - Source: https://commons.wikimedia.org/wiki/File:Carcinus_maenas_265985941.jpg
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- **images/photos/cricket-10.webp** — File:Feldgrille Gryllus campestris 2.jpg
+  - Author: Holger Krisp
+  - Source: https://commons.wikimedia.org/wiki/File:Feldgrille_Gryllus_campestris_2.jpg
   - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
 - **images/photos/crow-2.webp** — File:Carrion crow (Corvus corone) head.jpg
   - Author: Alexis Lours
@@ -857,6 +897,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/jellyfish-5.webp** — File:Aurelia aurita 126921382.jpg
   - Author: marina_sad
   - Source: https://commons.wikimedia.org/wiki/File:Aurelia_aurita_126921382.jpg
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- **images/photos/jellyfish-7.webp** — File:Cotylorhiza tuberculata 222471821.jpg
+  - Author: Sarah Faulwetter
+  - Source: https://commons.wikimedia.org/wiki/File:Cotylorhiza_tuberculata_222471821.jpg
   - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
 - **images/photos/koala-8.webp** — File:Phascolarctos cinereus ssp. victor.jpg
   - Author: Graeme Lunt
@@ -982,6 +1026,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: משה נאמן
   - Source: https://commons.wikimedia.org/wiki/File:Black_fat-tailed_scorpion_(Androctonus_bicolor)_in_Israel.jpg
   - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- **images/photos/scorpion-9.webp** — File:Buthus occitanus 156956507.jpg
+  - Author: Benjamin Carbuccia
+  - Source: https://commons.wikimedia.org/wiki/File:Buthus_occitanus_156956507.jpg
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
 - **images/photos/seagull-8.webp** — File:Silbermöwe (Larus argentatus) auf Spiekeroog 05.jpg
   - Author: Stephan Sprinz
   - Source: https://commons.wikimedia.org/wiki/File:Silberm%C3%B6we_(Larus_argentatus)_auf_Spiekeroog_05.jpg
@@ -993,6 +1041,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/seahorse-1.webp** — File:Hippocampus guttulatus head.jpg
   - Author: jujurenoult
   - Source: https://commons.wikimedia.org/wiki/File:Hippocampus_guttulatus_head.jpg
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- **images/photos/seahorse-10.webp** — File:Hippocampus guttulatus France.jpg
+  - Author: jujurenoult
+  - Source: https://commons.wikimedia.org/wiki/File:Hippocampus_guttulatus_France.jpg
   - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
 - **images/photos/seal-5.webp** — File:Seehund (Phoca vitulina) auf Spiekeroog 03.jpg
   - Author: Stephan Sprinz
@@ -1078,6 +1130,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: ognevit
   - Source: https://commons.wikimedia.org/wiki/File:Dendrocopos_major_121640527.jpg
   - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- **images/photos/worm-6.webp** — File:Aporrectodea rosea 258682963.jpg
+  - Author: Поляков Александр
+  - Source: https://commons.wikimedia.org/wiki/File:Aporrectodea_rosea_258682963.jpg
+  - Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
 
 ## CC BY-SA 2.0
 
@@ -1088,6 +1144,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/alpaca-6.webp** — File:Alpaca (Vicugna pacos) (8121538188).jpg
   - Author: Peter O'Connor aka anemoneprojectors
   - Source: https://commons.wikimedia.org/wiki/File:Alpaca_(Vicugna_pacos)_(8121538188).jpg
+  - Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+- **images/photos/ant-9.webp** — File:Trophallaxis (44499738910).jpg
+  - Author: Javier Ábalos from Valencia, España
+  - Source: https://commons.wikimedia.org/wiki/File:Trophallaxis_(44499738910).jpg
   - Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
 - **images/photos/badger-4.webp** — File:Deceased Meles meles - head.jpg
   - Author: Andrew Gray ( local userpage )
@@ -1161,6 +1221,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Eva Rinaldi
   - Source: https://commons.wikimedia.org/wiki/File:Carassius_auratus_(5407057060).jpg
   - Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+- **images/photos/fly-7.webp** — File:A green bottle fly on cow parsley - geograph.org.uk - 6889226.jpg
+  - Author: Walter Baxter
+  - Source: https://commons.wikimedia.org/wiki/File:A_green_bottle_fly_on_cow_parsley_-_geograph.org.uk_-_6889226.jpg
+  - Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
 - **images/photos/fox-2.webp** — File:Alaska Red Fox (Vulpes vulpes).jpg
   - Author: Gregory "Slobirdr" Smith
   - Source: https://commons.wikimedia.org/wiki/File:Alaska_Red_Fox_(Vulpes_vulpes).jpg
@@ -1220,6 +1284,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/pig-6.webp** — File:Domestic pig (Sus scrofa domesticus) (27690399411).jpg
   - Author: Peter O'Connor aka anemoneprojectors
   - Source: https://commons.wikimedia.org/wiki/File:Domestic_pig_(Sus_scrofa_domesticus)_(27690399411).jpg
+  - Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+- **images/photos/rat-10.webp** — File:Brown Rat (Rattus norvegicus), Baltasound - geograph.org.uk - 6751987.jpg
+  - Author: Mike Pennington
+  - Source: https://commons.wikimedia.org/wiki/File:Brown_Rat_(Rattus_norvegicus),_Baltasound_-_geograph.org.uk_-_6751987.jpg
   - Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
 - **images/photos/rat-2.webp** — File:Rattus norvegicus -Fairlands Valley Park, Stevenage, England-8.jpg
   - Author: AnemoneProjectors ( talk )
@@ -1296,6 +1364,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/whale-7.webp** — File:Humpback whale - Ballena jorobada (Megaptera novaeangliae).jpg
   - Author: Fernando Flores
   - Source: https://commons.wikimedia.org/wiki/File:Humpback_whale_-_Ballena_jorobada_(Megaptera_novaeangliae).jpg
+  - Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+- **images/photos/woodpecker-9.webp** — File:Green woodpecker (Picus viridis).jpg
+  - Author: hedera.baltica
+  - Source: https://commons.wikimedia.org/wiki/File:Green_woodpecker_(Picus_viridis).jpg
   - Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
 - **images/photos/worm-5.webp** — File:Earthworm on earth - heart.jpg
   - Author: pfly
@@ -1400,6 +1472,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Frank Vincentz
   - Source: https://commons.wikimedia.org/wiki/File:Saerbeck_-_Wildfreigehege_N%C3%B6ttler_Berg_-_Vicugna_pacos_03_ies.jpg
   - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- **images/photos/ant-10.webp** — File:Ant 2007-1.jpg
+  - Author: Alvesgaspar
+  - Source: https://commons.wikimedia.org/wiki/File:Ant_2007-1.jpg
+  - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
 - **images/photos/bat-2.webp** — File:Pipistrellus pipistrellus lateral.jpg
   - Author: Unknown
   - Source: https://commons.wikimedia.org/wiki/File:Pipistrellus_pipistrellus_lateral.jpg
@@ -1427,6 +1503,14 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/bee-5.webp** — File:Apis mellifera qtl1.jpg
   - Author: Quartl
   - Source: https://commons.wikimedia.org/wiki/File:Apis_mellifera_qtl1.jpg
+  - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- **images/photos/beetle-8.webp** — File:Cetonia-aurata.jpg
+  - Author: Chrumps
+  - Source: https://commons.wikimedia.org/wiki/File:Cetonia-aurata.jpg
+  - Licence: CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/)
+- **images/photos/beetle-9.webp** — File:Oryctes nasicornis-002.jpg
+  - Author: Hectonichus
+  - Source: https://commons.wikimedia.org/wiki/File:Oryctes_nasicornis-002.jpg
   - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
 - **images/photos/bison-5.webp** — File:Bison bison - 01.jpg
   - Author: Carlos Delgado
@@ -1612,6 +1696,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: JJ Harrison ( https://www.jjharrison.com.au/ )
   - Source: https://commons.wikimedia.org/wiki/File:Calliphora_vomitoria_Portrait.jpg
   - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- **images/photos/fly-6.webp** — File:Musca domestica September 2007-1.jpg
+  - Author: Alvesgaspar
+  - Source: https://commons.wikimedia.org/wiki/File:Musca_domestica_September_2007-1.jpg
+  - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
 - **images/photos/fox-5.webp** — File:Red Fox (Vulpes vulpes) (4).jpg
   - Author: Ken Billington
   - Source: https://commons.wikimedia.org/wiki/File:Red_Fox_(Vulpes_vulpes)_(4).jpg
@@ -1763,6 +1851,14 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/jellyfish-1.webp** — File:Aurelia aurita (Cnidaria) Luc Viatour.jpg
   - Author: Luc Viatour
   - Source: https://commons.wikimedia.org/wiki/File:Aurelia_aurita_(Cnidaria)_Luc_Viatour.jpg
+  - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- **images/photos/jellyfish-8.webp** — File:Meduses-Phyllorhiza punctata-Nausicaa-07-2024-Luc-Viatour.jpg
+  - Author: Lviatour
+  - Source: https://commons.wikimedia.org/wiki/File:Meduses-Phyllorhiza_punctata-Nausicaa-07-2024-Luc-Viatour.jpg
+  - Licence: CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/)
+- **images/photos/jellyfish-9.webp** — File:Phyllorhiza punctata (White-spotted jellyfish) edit.jpg
+  - Author: Nhobgood Nick Hobgood (original photograph), Papa Lima Whiskey (derivative edit)
+  - Source: https://commons.wikimedia.org/wiki/File:Phyllorhiza_punctata_(White-spotted_jellyfish)_edit.jpg
   - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
 - **images/photos/kangaroo-2.webp** — File:Eastern Grey Kangaroo Feeding edited.jpg
   - Author: Eastern_Grey_Kangaroo_Feeding.jpg : Toby Hudson derivative work: Durova ( talk )
@@ -2155,16 +2251,8 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 
 ## CC BY-SA 4.0
 
-- **audio/sounds/badger.ogg** — File:European Badger (Meles meles) (W1CDR0001490 BD4).ogg
-  - Author: Unknown
-  - Source: https://commons.wikimedia.org/wiki/File:European_Badger_(Meles_meles)_(W1CDR0001490_BD4).ogg
-  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **audio/sounds/cow.ogg** — File:Single Cow Moo.ogg
   - Author: MichaeltheFox8621
-  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
-- **audio/sounds/hoopoe.ogg** — File:Upupa africana - African Hoopoe XC601892.mp3
-  - Author: paulo kivuyo
-  - Source: https://commons.wikimedia.org/wiki/File:Upupa_africana_-_African_Hoopoe_XC601892.mp3
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/alpaca-1.webp** — File:Till Alpaca PM18-01.jpg
   - Author: Pieter Delicaat
@@ -2221,6 +2309,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/badger-7.webp** — File:Meles meles anakuma s3.JPG
   - Author: Alpsdake
   - Source: https://commons.wikimedia.org/wiki/File:Meles_meles_anakuma_s3.JPG
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/bat-10.webp** — File:Guardians of the Night – Indian Flying Fox in Bhaktapur.jpg
+  - Author: Sunuwargr
+  - Source: https://commons.wikimedia.org/wiki/File:Guardians_of_the_Night_%E2%80%93_Indian_Flying_Fox_in_Bhaktapur.jpg
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/bat-3.webp** — File:Myotis myotis Bad Orb.jpg
   - Author: Toter Alter Mann
@@ -2694,9 +2786,17 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: MicrocosmicWorld
   - Source: https://commons.wikimedia.org/wiki/File:Portrait_of_the_Housefly_(Musca_domestica)_at_10x.jpg
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/fly-10.webp** — File:2017.04.30.-08-Froschkanzelsee Lorsch--Graue Fleischfliege-Paarung.jpg
+  - Author: Andreas Eichler
+  - Source: https://commons.wikimedia.org/wiki/File:2017.04.30.-08-Froschkanzelsee_Lorsch--Graue_Fleischfliege-Paarung.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/fly-3.webp** — File:Mosca común (Musca domestica), Múnich, Alemania, 2020-06-24, DD 01-31 FS.jpg
   - Author: Diego Delso
   - Source: https://commons.wikimedia.org/wiki/File:Mosca_com%C3%BAn_(Musca_domestica),_M%C3%BAnich,_Alemania,_2020-06-24,_DD_01-31_FS.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/fly-9.webp** — File:-2018-10-04 Common House Fly (Musca domestica), Trimingham (2).JPG
+  - Author: Kolforn ( Kolforn ) I'd appreciate if you could mail me (Kolforn@gmail.com) if you want to use this picture out of the Wikimedia project scope. This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original. https://creativecommons.org/licenses/by-sa/4.0 CC BY-SA 4.0 Creative Commons Attribution-Share Alike 4.0 true true
+  - Source: https://commons.wikimedia.org/wiki/File:-2018-10-04_Common_House_Fly_(Musca_domestica),_Trimingham_(2).JPG
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/fox-1.webp** — File:Portrait of a red fox in Rautas fjällurskog.jpg
   - Author: ClaudiaTen
@@ -2966,6 +3066,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Lutz Fischer-Lamprecht
   - Source: https://commons.wikimedia.org/wiki/File:Phascolarctos_cinereus_in_Z%C3%BCriZoo_8699.jpg
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/ladybug-10.webp** — File:Close up of a Coccinella septempunctata on a leaf.jpg
+  - Author: Andrea Bonifazi
+  - Source: https://commons.wikimedia.org/wiki/File:Close_up_of_a_Coccinella_septempunctata_on_a_leaf.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/leopard-1.webp** — File:Leopard (Panthera pardus pardus) Kruger.jpg
   - Author: Charles J. Sharp
   - Source: https://commons.wikimedia.org/wiki/File:Leopard_(Panthera_pardus_pardus)_Kruger.jpg
@@ -3017,6 +3121,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/lion-8.webp** — File:Serengeti National Park 08 - lion - Panthera leo.jpg
   - Author: Thomas Fuhrmann
   - Source: https://commons.wikimedia.org/wiki/File:Serengeti_National_Park_08_-_lion_-_Panthera_leo.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/lizard-10.webp** — File:Lacerta viridis - male 01.JPG
+  - Author: Uoaei1
+  - Source: https://commons.wikimedia.org/wiki/File:Lacerta_viridis_-_male_01.JPG
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/lizard-8.webp** — File:Самка Прыткой ящерицы (Lacerta agilis).jpg
   - Author: Артём Полоз
@@ -3121,6 +3229,14 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/mosquito-6.webp** — File:Culex pipiens 02.JPG
   - Author: AfroBrazilian
   - Source: https://commons.wikimedia.org/wiki/File:Culex_pipiens_02.JPG
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/mosquito-8.webp** — File:Aedes aegypti on leaf.jpg
+  - Author: Wee Hong
+  - Source: https://commons.wikimedia.org/wiki/File:Aedes_aegypti_on_leaf.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/mosquito-9.webp** — File:Aedes albopictus (Mosquito tigre).jpg
+  - Author: Sixto Emmanuel Picones Puebla
+  - Source: https://commons.wikimedia.org/wiki/File:Aedes_albopictus_(Mosquito_tigre).jpg
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/mouse-3.webp** — File:Домовая мышь (Mus musculus), Москва.jpg
   - Author: Dion Art
@@ -3565,6 +3681,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/shrimp-7.webp** — File:Rockpool Prawn (Palaemon elegans) - Oslo, Norway 2020-08-12.jpg
   - Author: Ryan Hodnett
   - Source: https://commons.wikimedia.org/wiki/File:Rockpool_Prawn_(Palaemon_elegans)_-_Oslo,_Norway_2020-08-12.jpg
+  - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **images/photos/shrimp-9.webp** — File:Female Neocaridina davidi shrimp with eggs.jpg
+  - Author: TonyZimbinski
+  - Source: https://commons.wikimedia.org/wiki/File:Female_Neocaridina_davidi_shrimp_with_eggs.jpg
   - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **images/photos/skunk-3.webp** — File:Striped Skunk (Mephitis mephitis) DSC 0030 cropped.jpg
   - Author: Remove "cropped" from file name and see original file
@@ -4231,57 +4351,29 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 
 ## CC0 1.0
 
-- **audio/sounds/alpaca.ogg** — Camelids - Alpaca; High Moan, Take 2
-  - Author: TheKingOfGeeks360
-  - Source: https://freesound.org/people/TheKingOfGeeks360/sounds/868310/
-  - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
-- **audio/sounds/bat.ogg** — Bats squeak in the small cave
-  - Author: Selector
-  - Source: https://freesound.org/people/Selector/sounds/404152/
-  - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 - **audio/sounds/bear.ogg** — Bear Angry Growl
   - Author: celldroid
   - Source: https://freesound.org/people/celldroid/sounds/763026/
-  - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
-- **audio/sounds/bee.ogg** — Bees buzzing
-  - Author: smand
-  - Source: https://freesound.org/people/smand/sounds/521116/
-  - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
-- **audio/sounds/bison.ogg** — Bovines - American Bison; Nasal Huffs, Close Perspective
-  - Author: TheKingOfGeeks360
-  - Source: https://freesound.org/people/TheKingOfGeeks360/sounds/867549/
   - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 - **audio/sounds/camel.ogg** — G12-05-Camel Grunt.wav
   - Author: craigsmith
   - Source: https://freesound.org/people/craigsmith/sounds/437937/
   - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
-- **audio/sounds/chipmunk.ogg** — chitter chatter of chipmunks
-  - Author: Greego
-  - Source: https://freesound.org/people/Greego/sounds/351437/
+- **audio/sounds/chipmunk.ogg** — 130819 Chipmunk high pitched chirps, cottage ON
+  - Author: TRP
+  - Source: https://freesound.org/people/TRP/sounds/715681/
   - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 - **audio/sounds/cricket.ogg** — crickets_chirping.wav
   - Author: C-V
   - Source: https://freesound.org/people/C-V/sounds/521129/
   - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
-- **audio/sounds/crocodile.ogg** — Crocodile scream (Amazonian Rainforest)
-  - Author: felix.blume
-  - Source: https://freesound.org/people/felix.blume/sounds/403373/
-  - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 - **audio/sounds/crow.ogg** — crow.wav
   - Author: jess90
   - Source: https://freesound.org/people/jess90/sounds/581810/
   - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
-- **audio/sounds/deer.ogg** — Deer_Bark_5_s
-  - Author: ferventtorpor
-  - Source: https://freesound.org/people/ferventtorpor/sounds/696776/
-  - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 - **audio/sounds/dolphin.ogg** — Amazonian Dolphins
   - Author: felix.blume
   - Source: https://freesound.org/people/felix.blume/sounds/408555/
-  - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
-- **audio/sounds/donkey.ogg** — Donkey Braying in mountain (Blumlein)
-  - Author: Sacha.Julien
-  - Source: https://freesound.org/people/Sacha.Julien/sounds/759893/
   - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 - **audio/sounds/dove.ogg** — Dove cry 1
   - Author: 5ro4
@@ -4291,10 +4383,6 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Kinoton
   - Source: https://freesound.org/people/Kinoton/sounds/832476/
   - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
-- **audio/sounds/flamingo.ogg** — Flamingos in the Schoenbrunn ZOO, Vienna
-  - Author: TomaszBuga
-  - Source: https://freesound.org/people/TomaszBuga/sounds/742823/
-  - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 - **audio/sounds/fly.ogg** — fly buzzing
   - Author: cognito perceptu
   - Source: https://freesound.org/people/cognito%20perceptu/sounds/721120/
@@ -4303,57 +4391,29 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Bpianoholic
   - Source: https://freesound.org/people/Bpianoholic/sounds/511000/
   - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
-- **audio/sounds/frog.ogg** — Frog croaking sound effect
-  - Author: betterchinese
-  - Source: https://freesound.org/people/betterchinese/sounds/354132/
+- **audio/sounds/frog.ogg** — Frogs croaking
+  - Author: Uliah
+  - Source: https://freesound.org/people/Uliah/sounds/745965/
   - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 - **audio/sounds/goat.ogg** — mini Goat Baa
   - Author: satoristudios3
   - Source: https://freesound.org/people/satoristudios3/sounds/677218/
   - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
-- **audio/sounds/goose.ogg** — goose honk
-  - Author: jahjahjahjah
-  - Source: https://freesound.org/people/jahjahjahjah/sounds/805297/
+- **audio/sounds/gorilla.ogg** — Gorillaschrei.wav
+  - Author: J0ck0
+  - Source: https://freesound.org/people/J0ck0/sounds/397054/
   - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
-- **audio/sounds/gorilla.ogg** — G-Gorilla_1-2.aif
-  - Author: Ihopethisworks
-  - Source: https://freesound.org/people/Ihopethisworks/sounds/178188/
-  - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
-- **audio/sounds/hamster.ogg** — hamster Squeak， animal sound ，
-  - Author: lusania
-  - Source: https://freesound.org/people/lusania/sounds/815243/
-  - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
-- **audio/sounds/hedgehog.ogg** — Hedgehog smell and run.mp3
-  - Author: ffdown
-  - Source: https://freesound.org/people/ffdown/sounds/570301/
+- **audio/sounds/hedgehog.ogg** — Angry hedgehog sniffing 1
+  - Author: fthgurdy
+  - Source: https://freesound.org/people/fthgurdy/sounds/528183/
   - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 - **audio/sounds/hippo.ogg** — Hippopotamus Sounds
   - Author: cmp1
   - Source: https://freesound.org/people/cmp1/sounds/759858/
   - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
-- **audio/sounds/hyena.ogg** — HyenaLaugh2.wav
-  - Author: sounagix
-  - Source: https://freesound.org/people/sounagix/sounds/680845/
-  - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
-- **audio/sounds/jaguar.ogg** — jaguar_growl_roar.wav
-  - Author: Vaporpup
-  - Source: https://freesound.org/people/Vaporpup/sounds/571287/
-  - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
-- **audio/sounds/llama.ogg** — A guanaco (kind of patagonian llama) calling his guanaco-children into the forest. (Tierra del Fuego, Argentina)
-  - Author: felix.blume
-  - Source: https://freesound.org/people/felix.blume/sounds/134348/
-  - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
-- **audio/sounds/moose.ogg** — Moose_Elk.mp3
-  - Author: gleith
-  - Source: https://freesound.org/people/gleith/sounds/486554/
-  - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
-- **audio/sounds/mouse.ogg** — Mouse Rodent Squeak Whistle
-  - Author: SecureSubset
-  - Source: https://freesound.org/people/SecureSubset/sounds/800274/
-  - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
-- **audio/sounds/otter.ogg** — river otter or weasel 2006-09-17.mp3
-  - Author: stackpool
-  - Source: https://freesound.org/people/stackpool/sounds/23142/
+- **audio/sounds/mouse.ogg** — Mice Squeaks
+  - Author: berboberbo
+  - Source: https://freesound.org/people/berboberbo/sounds/727114/
   - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 - **audio/sounds/parrot.ogg** — Parrots in tree
   - Author: OroborosNZ
@@ -4367,9 +4427,9 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: GirlWithSoundRecorder
   - Source: https://freesound.org/people/GirlWithSoundRecorder/sounds/700949/
   - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
-- **audio/sounds/pig.ogg** — 10-Piggy oinks (voice and hand)-210819_2155.wav
-  - Author: SavReese
-  - Source: https://freesound.org/people/SavReese/sounds/595481/
+- **audio/sounds/pig.ogg** — Pig - Grunt and Squeal 3 - 96kHz.wav
+  - Author: JarredGibb
+  - Source: https://freesound.org/people/JarredGibb/sounds/233176/
   - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 - **audio/sounds/rabbit.ogg** — Rabbit oinks and squeaks
   - Author: kessir
@@ -4379,37 +4439,29 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: TRP
   - Source: https://freesound.org/people/TRP/sounds/571212/
   - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
-- **audio/sounds/rat.ogg** — rat-squeak.wav
-  - Author: toefur
-  - Source: https://freesound.org/people/toefur/sounds/288941/
+- **audio/sounds/rat.ogg** — Rodents - Brown Rats; Several Babies Squeaking, Close Perspective
+  - Author: TheKingOfGeeks360
+  - Source: https://freesound.org/people/TheKingOfGeeks360/sounds/841571/
   - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
-- **audio/sounds/rhino.ogg** — Rhinoceros Trumpeting Angry
-  - Author: bevibeldesign
-  - Source: https://freesound.org/people/bevibeldesign/sounds/350424/
-  - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
-- **audio/sounds/seagull.ogg** — Lost seagull.wav
-  - Author: SiriusParsec
-  - Source: https://freesound.org/people/SiriusParsec/sounds/532092/
+- **audio/sounds/rhino.ogg** — Indian rhinoceros (Rhinoceros unicornis)
+  - Author: Breviceps
+  - Source: https://freesound.org/people/Breviceps/sounds/535810/
   - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 - **audio/sounds/seal.ogg** — S01-14_Seal call and flipper claps.wav
   - Author: craigsmith
   - Source: https://freesound.org/people/craigsmith/sounds/675398/
   - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
-- **audio/sounds/snake.ogg** — Hissing Sound.wav
-  - Author: Yin_Yang_Jake007
-  - Source: https://freesound.org/people/Yin_Yang_Jake007/sounds/406089/
+- **audio/sounds/snake.ogg** — Snake hissing.mp3
+  - Author: schreibsel
+  - Source: https://freesound.org/people/schreibsel/sounds/540162/
   - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
-- **audio/sounds/sparrow.ogg** — White-crowned Sparrow Chirp
-  - Author: Zott820
-  - Source: https://freesound.org/people/Zott820/sounds/695297/
+- **audio/sounds/sparrow.ogg** — Songbirds - House Sparrow; Several Sparrows Chirping
+  - Author: TheKingOfGeeks360
+  - Source: https://freesound.org/people/TheKingOfGeeks360/sounds/861888/
   - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 - **audio/sounds/squirrel.ogg** — Backyard squirrel
   - Author: SoundsLikeYukon
   - Source: https://freesound.org/people/SoundsLikeYukon/sounds/820322/
-  - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
-- **audio/sounds/swan.ogg** — Trumpeter Swans fly land splash loud calls 2pm TTP A 190401.flac
-  - Author: TRP
-  - Source: https://freesound.org/people/TRP/sounds/574430/
   - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 - **audio/sounds/tiger.ogg** — Tiger Roar
   - Author: lauramellis
@@ -4423,25 +4475,9 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: pesticideX
   - Source: https://freesound.org/people/pesticideX/sounds/678192/
   - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
-- **audio/sounds/water_buffalo.ogg** — Bovines - Water Buffalo
-  - Author: TheKingOfGeeks360
-  - Source: https://freesound.org/people/TheKingOfGeeks360/sounds/844327/
-  - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
-- **audio/sounds/whale.ogg** — LowWhalesong.wav
-  - Author: RebekahDay
-  - Source: https://freesound.org/people/RebekahDay/sounds/171945/
-  - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
-- **audio/sounds/wolf.ogg** — Howling wolves
-  - Author: Kingcornz
-  - Source: https://freesound.org/people/Kingcornz/sounds/378334/
-  - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 - **audio/sounds/woodpecker.ogg** — CourtshipDrummingOfWoodpecker.wav
   - Author: JKata
   - Source: https://freesound.org/people/JKata/sounds/620236/
-  - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
-- **audio/sounds/yak.ogg** — Yak grunts
-  - Author: ali.g
-  - Source: https://freesound.org/people/ali.g/sounds/834331/
   - Licence: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 - **audio/sounds/zebra.ogg** — Zebras - Grant's Zebra Braying
   - Author: TheKingOfGeeks360
@@ -4519,9 +4555,6 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
   - Author: Myself
   - Source: https://commons.wikimedia.org/wiki/File:Giant_panda_twittering.ogg
   - Licence: Public domain
-- **audio/sounds/rooster.ogg** — File:Small rooster crowing.ogg
-  - Author: alys
-  - Licence: Public domain
 - **audio/sounds/sheep.ogg** — File:Sheep bleating.ogg
   - Author: earthcalling
   - Licence: Public domain
@@ -4536,6 +4569,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/bison-1.webp** — File:American bison k5680-1.jpg
   - Author: Jack Dykinga
   - Source: https://commons.wikimedia.org/wiki/File:American_bison_k5680-1.jpg
+  - Licence: Public domain
+- **images/photos/boar-8.webp** — File:Sus scrofa 1 - Otter, Owl, and Wildlife Park.jpg
+  - Author: Dave Pape
+  - Source: https://commons.wikimedia.org/wiki/File:Sus_scrofa_1_-_Otter,_Owl,_and_Wildlife_Park.jpg
   - Licence: Public domain
 - **images/photos/cat-3.webp** — File:Domestic cat 2011 G02.jpg
   - Author: George Chernilevsky
@@ -4608,6 +4645,10 @@ Zoopli collects no personal data, contains no advertising and offers no purchase
 - **images/photos/lizard-6.webp** — File:Lacerta agilis (Vatekov, 2001-07-07).jpg
   - Author: Tlusťa
   - Source: https://commons.wikimedia.org/wiki/File:Lacerta_agilis_(Vatekov,_2001-07-07).jpg
+  - Licence: Public domain
+- **images/photos/lobster-9.webp** — File:Humarus gammarus 1.jpg
+  - Author: Karelj
+  - Source: https://commons.wikimedia.org/wiki/File:Humarus_gammarus_1.jpg
   - Licence: Public domain
 - **images/photos/monkey-1.webp** — File:Macaca nigra self-portrait (rotated and cropped).jpg
   - Author: Self-portrait by the depicted Macaca nigra female; rotated and cropped by David Slater. See article .
